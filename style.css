@@ -1,0 +1,124 @@
+/* The game's own look (scripts/ui.gd): parchment with dark ink, buttons and tablets of dark stone with light text, runes as the ornament.
+   One pixel of the art is --px on the screen. The textures come from art/ui, in the game's repository. */
+@font-face { font-family: "Pirata One"; src: url("fonts/PirataOne-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: Alegreya; src: url("fonts/Alegreya.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Alegreya; src: url("fonts/Alegreya-Italic.ttf") format("truetype"); font-weight: 400 900; font-style: italic; font-display: swap; }
+
+:root {
+	--px: 3px;
+	--gold: #ffc76b;
+	--bone: #f0e4ca;
+	--ink: #2a1a12;
+	--faded: #54402a;      /* the worn ink of the game, darker, to be read at this size */
+	--rust: #8c2f16;
+	--chapter: #ccadff;
+	--night: #08070b;
+	--outline: #0a050f;
+	--title: "Pirata One", "Palatino Linotype", Georgia, serif;
+}
+@media (max-width: 40rem) { :root { --px: 2px; } }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+	margin: 0;
+	color: var(--bone);
+	background: var(--night) radial-gradient(60rem 34rem at 50% 100%, #2b1108, transparent) no-repeat;
+	font: 500 1.1875rem/1.5 Alegreya, Georgia, serif;
+	font-variant-numeric: lining-nums;
+}
+h1, h2, h3 { margin: 0; font-family: var(--title); font-weight: 400; line-height: 1.1; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; text-underline-offset: 0.15em; }
+b, strong { font-weight: 750; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* The title screen: the real hall, dark at the edges and behind the words (shaders/title.gdshader) */
+.hall {
+	position: relative;
+	display: grid;
+	place-items: center;
+	min-height: min(100svh, 62rem);
+	padding: 3rem 1.25rem 4rem;
+	background:
+		linear-gradient(transparent 82%, var(--night)),
+		radial-gradient(ellipse 46% 40% at 50% 50%, rgb(5 4 9 / 0.78), rgb(5 4 9 / 0.62) 45%, transparent),
+		linear-gradient(90deg, rgb(5 4 9 / 0.85), transparent 24%, transparent 76%, rgb(5 4 9 / 0.85)),
+		url("hall.webp") 50% 50% / cover no-repeat;
+}
+.title { text-align: center; }
+h1 {
+	font-size: clamp(4rem, 13vw, 9.5rem);
+	line-height: 0.9;
+	color: var(--gold);
+	-webkit-text-stroke: 0.11em var(--outline);
+	paint-order: stroke fill;
+}
+h1 span { display: block; margin-top: 0.1em; font-size: 0.36em; color: var(--chapter); -webkit-text-stroke-width: 0.16em; }
+.pitch { margin-top: 1.25rem; font-size: 1.375rem; text-wrap: balance; }
+.pitch, .password, .version { text-shadow: 0 0 0.5em var(--outline), 0 1px 0.15em var(--outline); }
+.downloads { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 2rem 0 1.25rem; padding: 0; list-style: none; }
+.version { position: absolute; right: 1.25rem; bottom: 1rem; color: #dbd1f2; }
+
+.stone {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.25rem;
+	min-width: min(22rem, 86vw);
+	padding: 0.25rem 0.75rem;
+	border: calc(6 * var(--px)) solid transparent;
+	border-image: url("ui/stone.png") 6 fill / calc(6 * var(--px)) repeat;
+	image-rendering: pixelated;
+	font-size: 1.375rem;
+	line-height: 1.2;
+	text-decoration: none;
+}
+.stone small { display: block; font-size: 1.0625rem; }
+.stone:hover { border-image-source: url("ui/stone_hover.png"); color: #fff6dc; }
+.stone:active { border-image-source: url("ui/stone_pressed.png"); color: var(--gold); }
+svg { fill: none; stroke: #16161f; stroke-width: 0.5; }
+.stone svg { flex: none; height: 1.75rem; }
+.stone:hover svg, .stone:focus-visible svg { stroke: var(--gold); }
+
+main { max-width: 68rem; margin: 0 auto; padding: 2rem 1rem 0; }
+.parchment, .tablet { image-rendering: pixelated; }
+.parchment {
+	color: var(--ink);
+	border: calc(14 * var(--px)) solid transparent;
+	border-image: url("ui/parchment.png") 14 fill / calc(14 * var(--px)) repeat;
+}
+.parchment h2, .parchment h3 { color: var(--rust); }
+.parchment h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.parchment h3 { font-size: 2rem; }
+.date, .needs { color: var(--faded); font-weight: 600; }
+.picture { display: block; margin: 1.25rem 0; }
+.picture img { display: block; width: 100%; height: auto; border: var(--px) solid var(--ink); image-rendering: auto; }
+.news ul { max-width: 44rem; }
+ul, ol { margin: 0; padding-left: 1.4rem; }
+li + li { margin-top: 0.5rem; }
+.downloads li + li { margin-top: 0; }
+.news ul { padding-left: 0; list-style: none; }
+.news li { position: relative; padding-left: 1.5rem; }
+.news li::before { content: ""; position: absolute; left: 0.25rem; top: 0.52em; width: 0.5rem; height: 0.5rem; background: var(--rust); transform: rotate(45deg); }
+ol li::marker { font-family: var(--title); font-size: 1.15em; color: var(--rust); }
+
+.over { margin-top: 5rem; font-size: clamp(2rem, 5vw, 3rem); color: var(--gold); text-align: center; }
+.under { max-width: 38rem; margin: 0.5rem auto 1.75rem; text-align: center; text-wrap: balance; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 1rem; }
+.pair ol { margin: 1rem 0; }
+
+.tablet {
+	max-width: 52rem;
+	margin: 5rem auto 0;
+	padding: 0.75rem 1rem;
+	border: calc(8 * var(--px)) solid transparent;
+	border-image: url("ui/tablet.png") 8 fill / calc(8 * var(--px)) repeat;
+}
+.tablet h2 { font-size: clamp(2rem, 5vw, 2.75rem); color: var(--gold); }
+.tablet ol { margin: 1rem 0; }
+.tablet ol li::marker { color: var(--gold); }
+
+footer { padding: 4rem 1.25rem 3rem; text-align: center; font-size: 1.0625rem; color: #b8ab98; }
+footer p + p { margin-top: 0.25rem; }
+.runes { height: 1.5rem; margin-bottom: 1.25rem; stroke: #8a6a3a; stroke-width: 0.45; }
