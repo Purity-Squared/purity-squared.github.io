@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch notes · Born Before</title>
+<meta name="description" content="Everything that changed in Born Before, from the newest version to the oldest.">
+<meta name="theme-color" content="#08070b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Born Before: patch notes">
+<meta property="og:description" content="The latest is 0.16.1: your own name, faster shots, and what an echo is worth.">
+<meta property="og:url" content="https://purity-squared.github.io/patches.html">
+<meta property="og:image" content="https://purity-squared.github.io/0.16.1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="fonts/PirataOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css?v=1687770307">
+</head>
+<body>
+
+<header class="hall low">
+	<nav class="tabs" aria-label="Pages">
+		<a class="tab" href="index.html">The game</a>
+		<a class="tab" href="patches.html" aria-current="page">Patch notes</a>
+	</nav>
+	<div class="title">
+		<h1>Patch notes</h1>
+		<p class="pitch">Everything that changed, from the newest version to the oldest.</p>
+	</div>
+</header>
+
+<main class="history">
+	<nav class="versions" aria-label="Versions">
+		<ol>
+			<li><a href="#v0.16.1"><b>0.16.1</b> <span>Your own name, faster shots, and what an echo is worth</span></a></li>
+			<li><a href="#v0.16.0"><b>0.16.0</b> <span>Playing together</span></a></li>
+			<li><a href="#v0.15.4"><b>0.15.4</b> <span>The three classes, drawn again</span></a></li>
+			<li><a href="#v0.15.3"><b>0.15.3</b> <span>The Pyromancer's fire, and a steady camera</span></a></li>
+			<li><a href="#v0.15.2"><b>0.15.2</b> <span>Where the boat goes</span></a></li>
+			<li><a href="#v0.15.1"><b>0.15.1</b> <span>Born Before on macOS</span></a></li>
+			<li><a href="#v0.15.0"><b>0.15.0</b> <span>The Greenmaw</span></a></li>
+			<li><a href="#v0.14.2"><b>0.14.2</b> <span>New effects for the items</span></a></li>
+			<li><a href="#v0.14.1"><b>0.14.1</b> <span>The phoenix of the dawn</span></a></li>
+			<li><a href="#v0.14.0"><b>0.14.0</b> <span>The Assassin reborn</span></a></li>
+			<li><a href="#v0.13.0"><b>0.13.0</b> <span>The hall comes back to life</span></a></li>
+			<li><a href="#v0.12.0"><b>0.12.0</b> <span>Portals to the dungeons</span></a></li>
+			<li><a href="#v0.11.0"><b>0.11.0</b> <span>New items, Memory Tier 11 and the Thankless Oar</span></a></li>
+			<li><a href="#v0.10.0"><b>0.10.0</b> <span>Night over the marsh, sandstorms, and damage that falls</span></a></li>
+			<li><a href="#v0.9.0"><b>0.9.0</b> <span>Thornferry, the marsh, and the Last Ferry</span></a></li>
+			<li><a href="#v0.8.0"><b>0.8.0</b> <span>Rings and necklaces</span></a></li>
+			<li><a href="#v0.7.3"><b>0.7.3</b> <span>Stronger beasts, bars on the hero and leveling up</span></a></li>
+			<li><a href="#v0.7.2"><b>0.7.2</b> <span>The Eternal Tier</span></a></li>
+			<li><a href="#v0.7.1"><b>0.7.1</b> <span>The Ranger's beasts, and every shot counts</span></a></li>
+			<li><a href="#v0.7.0"><b>0.7.0</b> <span>The desert and the Assassin</span></a></li>
+			<li><a href="#v0.6.1"><b>0.6.1</b> <span>Cooldowns on screen, chest pieces, drops and feathers</span></a></li>
+			<li><a href="#v0.6.0"><b>0.6.0</b> <span>Tiers 9 and 10</span></a></li>
+			<li><a href="#v0.5.0"><b>0.5.0</b> <span>The Gloamwood</span></a></li>
+			<li><a href="#v0.1.0"><b>0.1.0 to 0.4.0</b> <span>Before that</span></a></li>
+		</ol>
+	</nav>
+	<div class="feed">
+		<article class="parchment news" id="v0.16.1">
+			<h2><a href="#v0.16.1">0.16.1</a> <span>Your own name, faster shots, and what an echo is worth</span></h2>
+			<p class="date"><time datetime="2026-12-30">December 30, 2026</time></p>
+			<a class="picture" href="0.16.1.png"><img src="0.16.1.webp" width="1440" height="1382" alt="Coil at echo 48, with what the echo gives right under her name; the player's own name, on the screen where a new life begins; the Pyromancer's fire on its way; a beast arriving where the cursor is; the Warden, before being woken; and the echoes of a class in the Chronicle" fetchpriority="high"></a>
+			<ul>
+			<li><strong>You choose your own name</strong>, and every character of your save goes by it.
+			</li>
+			<li><strong>The Pyromancer's shots fly twice as fast, and the Ranger's, almost</strong>, so that both are much easier to land.
+			</li>
+			<li><strong>The Ranger's beast comes right where your cursor is.</strong>
+			</li>
+			<li><strong>Echoes no longer make a boss stronger.</strong> Each one makes its items a little more likely instead, up to three times at echo 100, and the game shows how much.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.16.1</summary>
+				<h3 id="all-0.16.1">Your name</h3>
+				<ul>
+				<li><strong>A new save asks for it</strong>, beside <em>Which soul returns?</em>. In the refuge, <strong>Rename</strong> changes it whenever you like.
+				</li>
+				<li>It is yours, and not one character's: everybody who is alive in the save takes it at once, and so does whoever is born next. Past lives keep the name they had.
+				</li>
+				<li>It has up to 14 letters, accents included. With friends, it is what they see over your head.
+				</li>
+				<li><strong>Leave it empty and each life brings a name of its own</strong>, as always. The characters you already have keep theirs until you write yours.
+				</li>
+				<li>The list of saves tells your characters apart by their class once they share a name.
+				</li></ul>
+				<h3>Shots</h3>
+				<div class="table"><table><thead>
+				<tr><th>Speed of a shot, in pixels a second</th><th>Before</th><th>Now</th></tr>
+				</thead><tbody>
+				<tr><td>Pyromancer</td><td>200</td><td><strong>420</strong></td></tr>
+				<tr><td>Ranger, tiers 0 to 7</td><td>260</td><td><strong>500</strong></td></tr>
+				<tr><td>Ranger, from tier 8 on</td><td>400</td><td><strong>500</strong></td></tr>
+				<tr><td>Assassin, tiers 0 to 7, and 11</td><td>330</td><td><strong>360</strong></td></tr>
+				<tr><td>Assassin, tiers 8 to 10</td><td>360</td><td>360</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li>Damage, reach and attacks per second are the same as before.
+				</li>
+				<li><strong>A class's shots now fly at the same speed at every tier</strong>, and so will those of the tiers to come. Only an Eternal Tier item may be different: <em>The Thankless Oar</em> keeps its own pace.
+				</li>
+				<li>A shot that grazes a small foe always counts. A fast one could jump over it between one frame and the next.
+				</li></ul>
+				<h3>The Ranger's beast</h3>
+				<ul>
+				<li><strong>From tier 0 to 9, the arrow goes to your cursor, and the beast comes there.</strong> It used to fly 120 pixels every time, however close you were aiming. That is still the farthest it goes.
+				</li>
+				<li><strong>It goes through whoever is in the way</strong>, and hurts each of them. Only a wall, or something as solid, stops it short.
+				</li>
+				<li>It is as fast as your other arrows, so the beast is there in a quarter of a second at most. It used to take half a second.
+				</li></ul>
+				<h3>Echoes</h3>
+				<ul>
+				<li><strong>They no longer make a boss stronger.</strong> The hundredth fight is the same as the first.
+				</li>
+				<li><strong>Each echo makes the boss's items a little more likely instead.</strong> That includes tiers 10 and 11, which echoes never touched before.
+				</li>
+				<li><strong>The game now shows what your echoes give</strong>: under the boss's name, before you wake it, and in the Chronicle.
+				</li></ul>
+				<h3>What each echo gives</h3>
+				<ul>
+				<li><strong>Items: 2% more per echo.</strong> At echo 10, the chance is 1.2 times that of the first win; at 50, double; at 100, triple. There it stops, and the count goes on.
+				</li>
+				<li><strong>Eternal Tier items: 0.5% per echo. Memories: 1% per echo.</strong>
+				</li>
+				<li>At echo 100 your class still deals 5% more damage to that boss, forever.
+				</li>
+				<li>Potions and phoenix feathers don't follow the echoes, and a boss still leaves three things at most, always the best ones.
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Chance in a win</th><th>First win</th><th>Echo 10</th><th>Echo 50</th><th>Echo 100</th></tr>
+				</thead><tbody>
+				<tr><td>Mawkin, tier 8</td><td>20%</td><td>24%</td><td>40%</td><td>60%</td></tr>
+				<tr><td>The matriarch, tier 10</td><td>5%</td><td>6%</td><td>10%</td><td>15%</td></tr>
+				<tr><td>Auger, tier 10</td><td>8%</td><td>9.6%</td><td>16%</td><td>24%</td></tr>
+				<tr><td>The Ferryman, tier 11</td><td>8%</td><td>9.6%</td><td>16%</td><td>24%</td></tr>
+				<tr><td>Pride, tier 11</td><td>11%</td><td>13%</td><td>22%</td><td>33%</td></tr>
+				<tr><td>Coil, tier 11</td><td>15%</td><td>18%</td><td>30%</td><td>45%</td></tr>
+				<tr><td>Auger, <em>The Unspent Hour</em></td><td>2.4%</td><td>2.5%</td><td>3%</td><td>3.6%</td></tr>
+				<tr><td>The Ferryman, <em>The Thankless Oar</em></td><td>2%</td><td>2.1%</td><td>2.5%</td><td>3%</td></tr>
+				<tr><td>Coil, <em>The Patient Drop</em></td><td>2%</td><td>2.1%</td><td>2.5%</td><td>3%</td></tr>
+				</tbody></table></div>
+				<h3>If you already had echoes</h3>
+				<ul>
+				<li>You keep every one of them, and they count by the new rule from now on.
+				</li>
+				<li><strong>At echo 10, a boss used to have two and a half times the health and hit 70% harder.</strong> Some things it gave were the payment for that, and are now less common there:
+				<ul>
+				<li>Mawkin's tier 8 goes from 70% to 24%.
+				</li>
+				<li>The exiled king's tier 5 goes from certain to 52%.
+				</li>
+				<li>The Warden's tier 3 goes from certain to 45%, and its tier 4, from certain to 12%. They still come only to a class that has already beaten it, and grow to certain and 30% at echo 100.
+				</li>
+				<li>Memories go from 3.5 times to 1.1.
+				</li></ul>
+				</li></ul>
+				<h3>Playing with friends</h3>
+				<ul>
+				<li>A boss's strength no longer depends on anybody's echoes, only on how many of you are there. Each of you sees your own echo and has the chances it gives.
+				</li></ul>
+				<h3>Fixed</h3>
+				<ul>
+				<li><em>Tidecaller Bolt</em>: the waterspout could stumble, unseen, on a foe that had just fallen.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.16.0">
+			<h2><a href="#v0.16.0">0.16.0</a> <span>Playing together</span></h2>
+			<p class="date"><time datetime="2026-12-30">December 30, 2026</time></p>
+			<a class="picture" href="0.16.0.png"><img src="0.16.0.webp" width="1440" height="1300" alt="Four friends against Auger, in the Last Oasis, with their names over their heads and their health on the left; the room, with its code, who is in it and where they are; and the four of them inside Coil's circle" loading="lazy"></a>
+			<ul>
+			<li><strong>You can now play with friends, up to four of you.</strong> One opens a room and sends its code to the others. The whole game is there: the island, the Catacombs, the mainland, every dungeon and every boss.
+			</li>
+			<li><strong>Each of you has your own save, your own items and your own drops.</strong> Nobody takes anything from anybody.
+			</li>
+			<li><strong>Creatures and bosses have more health for each friend who is there.</strong> They don't hit any harder.
+			</li>
+			<li><strong>Death is still forever</strong>, but only for whoever dies. They choose who to be next and stay in the room, while the others fight on.
+			</li>
+			<li><strong>Alone, the game is exactly as it was.</strong>
+			</li></ul>
+			<details>
+				<summary>Everything in 0.16.0</summary>
+				<h3 id="all-0.16.0">The room</h3>
+				<ul>
+				<li><strong>Co-op</strong> is on the title screen and in the refuge. <em>Open a room</em> gives you a code of five letters, and your friends type it in the same place.
+				</li>
+				<li>Nobody has to change anything in their own network. You all need the same version of the game.
+				</li>
+				<li>The panel shows who is in the room, their class and level, and where they are.
+				</li>
+				<li><strong>Go</strong>, beside a friend's name, takes you straight to them, even to a place you haven't opened yet. It is in the refuge: press <strong>R</strong> at home, or choose <em>Characters and upgrades</em> in Esc. It waits while they are facing a boss, and doesn't lead to the temple or the hall, where you go on your own.
+				</li>
+				<li>If the connection is lost, you go on alone from where you are, and lose nothing.
+				</li></ul>
+				<h3>Side by side</h3>
+				<ul>
+				<li><strong>Whoever is in the same place plays together</strong>, and you don't have to be: one of you may be in the desert while two are in a dungeon.
+				</li>
+				<li>Your friends' names are over their heads, and their health is on the left of the screen. When you can't see them, an arrow at the edge shows the way, and so does the map.
+				</li>
+				<li><strong>What your friends set off is fainter on your screen</strong>: their powers, their shots and the light of both. Your own is as bright as ever, and so is what comes at you.
+				</li>
+				<li><strong>The game doesn't stop for a menu while a friend is with you</strong>: your hero stands still, and can be hit. Alone in a place, it stops as always.
+				</li></ul>
+				<h3>Creatures and bosses</h3>
+				<ul>
+				<li><strong>Health, for each friend beyond the first</strong>: 60% more for creatures, counting only whoever is near them, and 90% more for bosses and mini-bosses. It follows whoever comes and goes.
+				</li>
+				<li>Creatures go after the closest of you. A boss changes its mind every 4 to 7 seconds, never in the middle of a blow.
+				</li>
+				<li>You are only hurt by what touches you on your own screen, even when the connection is slow.
+				</li>
+				<li><strong>A boss is as strong as the lowest echo among you</strong>, so that somebody who has never met it can come along. Each of you is still rewarded for your own.
+				</li>
+				<li>If somebody leaves in the middle of a fight, it goes on for the others.
+				</li></ul>
+				<h3>Drops and portals</h3>
+				<ul>
+				<li><strong>Each of you rolls your own drops</strong> and sees only your own sacks. Experience, Memories, kills and echoes are your own too.
+				</li>
+				<li>A creature counts for whoever struck it or was near it when it fell. A boss counts for everybody in the place.
+				</li>
+				<li><strong>A portal is for all of you.</strong> Each one goes in once, and can go back in while a friend is still inside. It is certain after 60 deaths, instead of 150, when one of you has never beaten its boss.
+				</li>
+				<li>The sandstorm comes at the same time for everybody.
+				</li>
+				<li>Obelisks, the forge, the phoenix and the hall are still each one's own.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.15.4">
+			<h2><a href="#v0.15.4">0.15.4</a> <span>The three classes, drawn again</span></h2>
+			<p class="date"><time datetime="2026-12-29">December 29, 2026</time></p>
+			<a class="picture" href="0.15.4.png"><img src="0.15.4.webp" width="1440" height="1037" alt="The Ranger, the Pyromancer and the Assassin in the four skins; and the three of them attacking, with the shot already clear of the body" loading="lazy"></a>
+			<ul>
+			<li><strong>The three classes have a new look</strong>: small and round under the hood, with bright eyes and a lock of hair.
+			</li>
+			<li><strong>No more arms.</strong> Only small hands, at the sides of the body, holding the weapon. Nothing comes out of the chest.
+			</li>
+			<li><strong>Arrows and blades leave from in front of you</strong>, and no longer from behind your back.
+			</li>
+			<li><strong>The Pyromancer throws the torch with no gesture.</strong> The head of the staff lights up, and the torch leaves from there.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.15.4</summary>
+				<h3 id="all-0.15.4">The new look</h3>
+				<ul>
+				<li>All four skins of each class were drawn again, with every weapon, standing, blinking and walking, and in the menus too. The size is the same as before.
+				</li>
+				<li><strong>Ranger</strong>: a round hood, a leather vest, and the quiver on the back. The bow turns a little lower, and no longer covers the face.
+				</li>
+				<li><strong>Pyromancer</strong>: a pointed hood with a curled tip and a golden collar. In <strong>Eternal</strong> the whole face burns, with white eyes.
+				</li>
+				<li><strong>Assassin</strong>: the scarf is pulled up over the nose, in place of the bone mask. The blades are held up, one on each side. With the <em>Two Moons</em>, one is light and the other dark.
+				</li>
+				<li>The color of the hair changes with the skin.
+				</li></ul>
+				<h3>Shots</h3>
+				<ul>
+				<li>The arrows of the Ranger, with the bow, the crossbow and the special, and the blades of the Assassin are now seen from in front of the weapon on.
+				</li>
+				<li>The trail of light behind an arrow, from tier 3 on, no longer starts behind the Ranger.
+				</li>
+				<li>Only the drawing changed. Damage, range, speed and where each shot hits are the same as before, and so are the area, the cost and the speed of the Pyromancer's special.
+				</li>
+				<li>The head of the staff now also lights up when you use a grimoire.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.15.3">
+			<h2><a href="#v0.15.3">0.15.3</a> <span>The Pyromancer's fire, and a steady camera</span></h2>
+			<p class="date"><time datetime="2026-12-29">December 29, 2026</time></p>
+			<a class="picture" href="0.15.3.png"><img src="0.15.3.webp" width="1440" height="1229" alt="The fire of the torches of tier 0, 2 and 7; and the Pyromancer throwing one, with the enemy shots still in the air, facing each side; the view ahead of the hero, with the automatic attack on; and Orvar, ready to fill the potions" loading="lazy"></a>
+			<ul>
+			<li><strong>The Pyromancer's special no longer puts out enemy shots.</strong> It used to, and nothing in the game said so. You now have to dodge them.
+			</li>
+			<li><strong>The fire of the torch is new</strong>: a ring of flames, with the middle free, so that you can see who is burning and what is coming at you.
+			</li>
+			<li><strong>The Pyromancer has shoulders and elbows.</strong> Both arms were drawn again.
+			</li>
+			<li><strong>The camera stands still on you.</strong> It no longer leans toward the mouse or trails behind. <strong>X</strong> shows more of what is ahead.
+			</li>
+			<li><strong>Ctrl attacks for you</strong>, where the mouse points, with no button held.
+			</li>
+			<li><strong>Orvar fills your potions.</strong> Ask him, and both go to 5/5.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.15.3</summary>
+				<h3 id="all-0.15.3">Pyromancer</h3>
+				<ul>
+				<li><strong>Using the special</strong> used to erase every enemy shot around you, up to 34 px away at tier 0 and 74 px at tier 11, with the torches and the grimoires. <strong>Where a torch landed</strong>, it erased the ones inside the fire too. Neither happens any more.
+				</li>
+				<li>What an item says it does still works: <em>Keeper's Flames</em>, <em>Ash Circle</em> and <em>Hush</em> go on stopping shots at the moment of a killing blow.
+				</li>
+				<li><strong>The ring of fire</strong> (torches of tier 0 to 7) stands exactly where the fire ends, and whoever touches it burns. It opens from where the torch lands, and dies down before it goes out. The <strong>Grave Torch</strong>, the <strong>Beacon Torch</strong> and the <strong>Widow's Torch</strong> still blink before they burst.
+				</li>
+				<li>Damage, area and duration are the same as before.
+				</li>
+				<li><strong>The arms</strong>: the one with the staff leaves the shoulder, and no longer covers the face. The one that throws the torch rises away from the hood. In all four skins, with every staff.
+				</li></ul>
+				<h3>Camera</h3>
+				<ul>
+				<li><strong>It is always on you.</strong> It used to lean up to 17 px toward the mouse, and to follow you with a small delay.
+				</li>
+				<li><strong>Look ahead</strong> (<strong>X</strong>): the view goes 40 px toward the top of the screen, whatever way it is turned, and stays there until you press the key again. The game remembers it, even after you close it.
+				</li></ul>
+				<h3>Automatic attack</h3>
+				<ul>
+				<li><strong>Ctrl</strong> turns it on and off. You still aim with the mouse, and the special is still yours to use. It is exactly as fast as holding the button.
+				</li>
+				<li>It waits while the mouse is over a panel, and while you talk to someone. The screen shows when it is on, above the health bar.
+				</li>
+				<li>Every new place and every new life starts with it off.
+				</li>
+				<li>Both keys can be changed in Settings.
+				</li></ul>
+				<h3>Orvar</h3>
+				<ul>
+				<li><strong>&quot;Could you fill my potions?&quot;</strong> is now the last question, in the temple and in the hall. Health and mana go to 5/5, for free, as often as you ask. The bag stays as it is.
+				</li></ul>
+				<h3>Assassin</h3>
+				<ul>
+				<li>The masks of tier 7 to 11 now say that their smoke eats shots. It always did.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.15.2">
+			<h2><a href="#v0.15.2">0.15.2</a> <span>Where the boat goes</span></h2>
+			<p class="date"><time datetime="2026-12-28">December 28, 2026</time></p>
+			<a class="picture" href="0.15.2.png"><img src="0.15.2.webp" width="1810" height="1542" alt="The boat's new window, with a picture for each shore; the open sea behind one of the question marks; the new pier, in the hall and on the mainland; and the way home, beside the bag" loading="lazy"></a>
+			<ul>
+			<li><strong>The boat now shows where it can take you.</strong> Each shore is a square with a picture of its own, and the pictures move.
+			</li>
+			<li><strong>The mainland has a name: Yestermark.</strong> It is the first of three tabs. The other two are question marks, for now.
+			</li>
+			<li><strong>The pier was rebuilt</strong>, in the hall and on the mainland.
+			</li>
+			<li><strong>The way home is on the screen</strong>: to the right of the bag, a small hall and the key that takes you there.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.15.2</summary>
+				<h3 id="all-0.15.2">The boat</h3>
+				<ul>
+				<li><strong>One picture for each place</strong>: The Landing, Low Harrow, the Gloamwood, the Hollow Sands, Thornferry and the Greenmaw. Hover over one to read about it, click it to sail there.
+				</li>
+				<li><strong>A place whose obelisk still sleeps</strong> is only a shape in the fog, with no name.
+				</li>
+				<li><em>Stay</em>, or Esc, closes the window. With every obelisk awake, the old list didn't fit on the screen, and <em>Stay</em> was left outside it.
+				</li>
+				<li>The map of the mainland now says <em>Yestermark</em> at the top.
+				</li></ul>
+				<h3>The pier</h3>
+				<ul>
+				<li>Worn boards on piles, over the water, with the beach passing underneath. There is a low rail, a lantern, and a wider end where things wait for the boat.
+				</li></ul>
+				<h3>The way home</h3>
+				<ul>
+				<li>R takes you home at once, from anywhere, as it always did. Now the screen reminds you, and if you change the key in Settings, the one shown changes too.
+				</li></ul>
+				<h3>Fixed</h3>
+				<ul>
+				<li>Going from one place to another with the view turned left walls, fences and houses crooked on arrival, until you turned the view again.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.15.1">
+			<h2><a href="#v0.15.1">0.15.1</a> <span>Born Before on macOS</span></h2>
+			<p class="date"><time datetime="2026-12-28">December 28, 2026</time></p>
+			<a class="picture" href="0.15.1.png"><img src="0.15.1.webp" width="1440" height="1022" alt="The title screen of version 0.15.1, and the Assassin against the training dummy from a distance, with the sets of tier 4, 8 and 11" loading="lazy"></a>
+			<ul>
+			<li><strong>Born Before now runs on macOS too.</strong> One download for every Mac, with or without an M chip, and the same game as on Windows.
+			</li>
+			<li><strong>The Assassin deals 30% more damage from a distance</strong>, from tier 1 to 11. Right next to the target, the damage is the same as before.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.15.1</summary>
+				<h3 id="all-0.15.1">macOS</h3>
+				<ul>
+				<li><strong>You need</strong> macOS 13 or newer, or macOS 12 on an older Mac, without an M chip.
+				</li>
+				<li><strong>The first time you open it, macOS asks for your permission</strong>: <em>System Settings &gt; Privacy &amp; Security &gt; Open Anyway</em>. It may ask again after each update. The steps are in <em>Download and play</em>, on the page of the game.
+				</li>
+				<li>Your progress is kept away from the game, as on Windows: updating never touches it.
+				</li>
+				<li>The Mac version is new and has been played far less. If something looks wrong, tell us.
+				</li></ul>
+				<h3>Assassin</h3>
+				<ul>
+				<li><strong>The blades deal 30% more damage</strong>, from tier 1 to 11.
+				</li>
+				<li><strong>The bonus for striking up close goes from 50% to 15%.</strong> The two cancel out within 40 px of the target (48 px from tier 8 on). Everywhere else, all of the 30% is yours: you no longer have to be glued to a boss to do your damage.
+				</li>
+				<li>The knives of tier 0 stay as they were.
+				</li>
+				<li>Measured on the training dummy, level 40, full set, from about 70 px away:
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Tier</th><th>DPS before</th><th>DPS now</th></tr>
+				</thead><tbody>
+				<tr><td>4</td><td>64</td><td>83</td></tr>
+				<tr><td>7</td><td>231</td><td>298</td></tr>
+				<tr><td>8</td><td>416</td><td>540</td></tr>
+				<tr><td>9</td><td>678</td><td>883</td></tr>
+				<tr><td>10</td><td>1,207</td><td>1,561</td></tr>
+				<tr><td>11</td><td>2,034</td><td>2,451</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li><strong>The damage shown in the bag</strong> no longer counts the bonus up close, so it is nearer to what you really do in a fight.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.15.0">
+			<h2><a href="#v0.15.0">0.15.0</a> <span>The Greenmaw</span></h2>
+			<p class="date"><time datetime="2026-12-28">December 28, 2026</time></p>
+			<a class="picture" href="0.15.0.png"><img src="0.15.0.webp" width="1440" height="1394" alt="The Swallowed City, The Thousand, The Lyrebird and Old Drum; the flower and the empty skin that lead to the two dungeons; Haymaker, Sliver and The Patient Drop; Pride in the ring of the Green Court, and Coil closing the circle" loading="lazy"></a>
+			<ul>
+			<li><strong>A new region: the Greenmaw</strong>, the jungle to the northwest, between the Gloamwood and Thornferry. A little harder than the marsh, and it pays better.
+			</li>
+			<li><strong>Tall grass</strong> covers a good part of it. It hides whoever stands in it, them and you, and every blow of yours cuts it down.
+			</li>
+			<li><strong>Two dungeons in the same region.</strong> The Green Court (4 out of 10) is a coliseum with the beasts in the stands, two fighters and a king. The Viper's Den (5 out of 10) is rarer, and the hardest place in the game so far.
+			</li>
+			<li><strong>The Patient Drop</strong>, the third item of the Eternal Tier, and the first of the Assassin: a vial with the venom of the snake.
+			</li>
+			<li><strong>The hall goes on getting better</strong>: Orvar mends the floor once Coil falls, and lays a new runner once Pride does.
+			</li>
+			<li><strong>The Assassin hits harder on a single target</strong>, and no blade passes beside it any more.
+			</li>
+			<li><strong>The Pyromancer's flames burn 12% less.</strong> The coat of tier 11 keeps its damage, and fills the screen far less.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.15.0</summary>
+				<h3 id="all-0.15.0">The Greenmaw</h3>
+				<ul>
+				<li>You can walk there from the Gloamwood or from Thornferry. It is always day. Deeper in are the ruins of <strong>the Swallowed City</strong>.
+				</li>
+				<li><strong>The tall grass</strong>: from far away nobody sees you in it, and all you see of what waits there is its eyes. Your shots, fire and blades cut it, and it grows back in 20 seconds. It never hides a shot.
+				</li>
+				<li><strong>Nine creatures that work together.</strong> The Strangler holds your feet and the Leaf Mantis leaps at whoever is held. The Howler wakes everyone within reach. Macaws cross in arcs, the Pangolin rolls up and takes the shots meant for others, the Corpse Lily opens when you come near, and the Marching Ants close the way behind you. The two large ones are the Garden Sloth, which heals the rest, and the Fallen Idol, a stone head that gets up.
+				</li>
+				<li><strong>Three mini-bosses roam it.</strong> <em>The Thousand</em> is a colony of ants in the shape of a man, smaller and faster the more you hurt it. <em>The Lyrebird</em> plays a stolen sound before each blow, and it is always the wrong one. <em>Old Drum</em> strikes on the beat, and the beat speeds up.
+				</li>
+				<li>Its <strong>obelisk</strong> lights up when Pride falls for the first time.
+				</li></ul>
+				<h3>The hall</h3>
+				<ul>
+				<li><strong>After the first Coil of the account, Orvar mends the floor</strong>: no grass, no tree, no rubble and no broken column inside, and new stone from wall to wall.
+				</li>
+				<li><strong>After the first Pride, he lays a new runner</strong>, red and gold, from the ring to the door.
+				</li>
+				<li>He comes over to tell you each time, and the title screen shows the hall as you left it.
+				</li></ul>
+				<h3>Assassin</h3>
+				<ul>
+				<li><strong>The blades deal 12% more damage</strong>, at every tier.
+				</li>
+				<li><strong>At tiers 9 and 10, the three blades of each throw cross on the target.</strong> The outer two used to spread, and flew past anything small: from 70 px away, the whole set of tier 10 went from about 750 to 1,410 DPS.
+				</li></ul>
+				<h3>Pyromancer</h3>
+				<ul>
+				<li><strong>The flames of the special deal 12% less damage</strong>, at every tier. That goes for the fire on the ground up to tier 7 and for the flames that stack on a foe from tier 8 on, and so for <em>Judgement</em>, which bursts them.
+				</li>
+				<li>What hits at once is the same: the pitch when it lands, the wisps, the falling sun of tier 10 and the hand of tier 11.
+				</li></ul>
+				<h3>Wyrmhide Coat (tier 11)</h3>
+				<ul>
+				<li><strong><em>Dragonline</em> is rare and strong now, instead of coming all the time.</strong> Each attack has a <strong>4%</strong> chance to send the line of fire, about once every 10 seconds (it was every fifth attack, once every 2). Whoever it touches, or steps on its embers, <strong>burns for 6 seconds wherever they go</strong>, for 95% of the blow every half second.
+				</li>
+				<li>The damage over a fight is the same as before, and the screen is much cleaner.
+				</li></ul>
+				<h3>Two portals</h3>
+				<ul>
+				<li>What dies in the jungle may leave open <strong>a flower as tall as a house</strong>, to the Green Court. <strong>1 in 6</strong> of them, or 1 in 3 when a mini-boss falls, is <strong>an empty skin</strong> instead, to the Viper's Den.
+				</li></ul>
+				<h3>The Green Court (4 out of 10)</h3>
+				<ul>
+				<li><strong>Three courtyards, rolled on every visit, and then the pens.</strong> Each courtyard has its own beasts, and in the last one a stone head gets up. <strong>The gate to the ring only lifts for whoever empties the pens</strong>, and when the first ones fall, four more come out.
+				</li>
+				<li>Nine kinds of animals watch from the stands, and they react to the fight. They never touch you.
+				</li>
+				<li><strong>Haymaker</strong>, the gorilla with the boxing gloves: his guard lets almost nothing through from the front. Every 25 seconds the gong rings and he sits down for 3.
+				</li>
+				<li><strong>Sliver</strong>, the chimpanzee with the sword and one eye: he doesn't see what is on his blind side, and he cuts your shots in two and sends them back. When he holds the sword and goes through the ring, <strong>the line of the cut shows for more than a second before it opens</strong>.
+				</li>
+				<li><strong>Pride, King of the Jungle</strong>, comes down from his throne when both have fallen. His roar goes every way at once, with no opening: only stone stops it. The screen warns you, and you have a little over 4 seconds to find it.
+				</li>
+				<li><strong>The six pillars go through all three fights.</strong> Each stands two strong blows, and the last one never falls. The ones you save from the first two fights are your shelter in the third.
+				</li></ul>
+				<h3>The Viper's Den (5 out of 10)</h3>
+				<ul>
+				<li>Dark galleries where old skins hang and hide what is behind them until you cut them. Four new creatures, and eggs that hatch if you take your time.
+				</li>
+				<li><strong>Coil</strong> is one snake, all of it in sight, and her body is the wall. She goes round the edge of the chamber, and at each of the four acts she leaves her skin behind and closes in. Whoever takes too long sees her close in all the same.
+				</li>
+				<li>The head takes full damage and the body, a third. What swells under her scales is worth breaking.
+				</li></ul>
+				<h3>Items</h3>
+				<div class="table"><table><thead>
+				<tr><th></th><th>Thornferry</th><th>The Greenmaw</th></tr>
+				</thead><tbody>
+				<tr><td>Tier 10 from the boss</td><td>30%</td><td><strong>40%</strong> from Pride, <strong>50%</strong> from Coil</td></tr>
+				<tr><td>Tier 11 from the boss</td><td>8%</td><td><strong>11%</strong> from Pride, <strong>15%</strong> from Coil</td></tr>
+				<tr><td>Mini-bosses of the region</td><td>8% and 1%</td><td><strong>11%</strong> and <strong>1.5%</strong></td></tr>
+				<tr><td>Feathers from creatures</td><td>1.4% to 1.8%</td><td><strong>1.9% to 2.4%</strong>, and 3% in the den</td></tr>
+				<tr><td>Tier 9 from common creatures</td><td>1.8% to 2.2%</td><td><strong>2.5% to 3%</strong></td></tr>
+				</tbody></table></div>
+				<ul>
+				<li>Coil always leaves <strong>3 to 5 feathers</strong>.
+				</li>
+				<li><strong>Tier 11</strong> no longer comes only from the marsh.
+				</li></ul>
+				<h3>The Patient Drop (Eternal Tier, Assassin)</h3>
+				<ul>
+				<li>From Coil, in 2% of victories. It is worn <strong>in the place of the mask</strong>: the special throws the vial where you aim instead of taking the step. There is no way out of a corner with it on.
+				</li>
+				<li>It breaks over everyone within 58 px and leaves its venom on the ground for 3 seconds. Whoever it touches is poisoned for 8 seconds, with damage every half second, and <strong>takes 30% more damage from your thrown blades</strong> meanwhile.
+				</li>
+				<li>It costs 110 mana, and gives Wisdom 32, Strength 24, Dexterity 12 and 80 mana. No mask gives Dexterity.
+				</li>
+				<li><strong>It has the strength of a tier 12</strong>, the first in the game. The venom deals about 350 damage every half second with a set of tier 9, 385 with tier 10 and 425 with tier 11, to everyone it touches.
+				</li>
+				<li>On a full set of tier 11, against a single foe, it takes the Assassin from 3,110 to 3,610 DPS. Against many, much more.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.14.2">
+			<h2><a href="#v0.14.2">0.14.2</a> <span>New effects for the items</span></h2>
+			<p class="date"><time datetime="2026-12-28">December 28, 2026</time></p>
+			<a class="picture" href="0.14.2.png"><img src="0.14.2.webp" width="1440" height="1120" alt="Skyfall, the wings of Molten Scales, Starfall, the Dragonline, Hush, the smaller phoenix in the hall, the two new waves of the Last Ferry, the Ferryman, and the skulls, the drum and the bones of Old Gullet" loading="lazy"></a>
+			<ul>
+			<li><strong>The powers of the items have been redrawn.</strong> Lightning opens a crater, the dragon coat spreads its wings, the falling star shatters the ground. The old lines and circles are gone.
+			</li>
+			<li><strong>The items only look different.</strong> Their damage, reach, timing and costs are exactly the same.
+			</li>
+			<li><strong>The Ferryman no longer asks for a fare.</strong> The fight begins by itself after the last wave, and there are now seven waves on the river instead of five.
+			</li>
+			<li><strong>Old Gullet is dangerous now.</strong> The goblin chief of the Gloamwood hits harder, never stands idle, and has two new attacks.
+			</li>
+			<li><strong>The phoenix in the hall is smaller</strong>: about two thirds of what she was.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.14.2</summary>
+				<h3 id="all-0.14.2">Ranger</h3>
+				<ul>
+				<li><strong>Thunderhead</strong> (tier 11), <em>Skyfall</em>: a branching bolt strikes twice and leaves a crater that cools down little by little, with rocks thrown up around the foe. Every other charged foe gets a smaller one.
+				</li>
+				<li><strong>Wyrmhide Coat</strong> (tier 11), <em>Molten Scales</em>: <strong>two dragon wings open on your back</strong> when the coat wakes, beat while there are scales left, and fold again. They turn translucent if an enemy is behind them. The scales circling you are new as well.
+				</li>
+				<li><strong>Wyrmhide Coat</strong> (tier 11), <em>Dragonline</em>: the orange trail is now a crack that splits the ground, with the head of a dragon running along it and fire standing where it passed.
+				</li>
+				<li><strong>Dawnrunner's Coat</strong> (tier 10), <em>Slipstream</em>: feathers and wind around you, instead of an arc.
+				</li>
+				<li><strong>Drumhide Coat</strong> (tier 9) and <strong>Dawnrunner's Coat</strong> (tier 10), <em>Fourth Beat</em>: two waves, one after the other, as if from a drum.
+				</li>
+				<li><strong>Silverback Bolt</strong> (tier 9): the ground really breaks under the gorilla's fists, and more so when it leaves.
+				</li></ul>
+				<h3>Pyromancer</h3>
+				<ul>
+				<li><strong>The Fallen Star</strong> (tier 11), <em>Starfall</em>: a circle of stars lights up one by one, the star falls with its tail behind it, and the ground bursts open where it lands.
+				</li>
+				<li><strong>First Snow</strong> (tier 11), <em>Hush</em>: frost spreads over the ground as far as the power reaches, with ice at its edge and snow in the air, and melts when it ends or when you leave it behind.
+				</li>
+				<li><strong>The Book With Hands</strong> (tier 11): the hand now comes out of a burning crack that opens before it, and closes after.
+				</li>
+				<li><strong>Grimoire of the Small Sun</strong> (tier 10): the sun has a crown of fire, and sets in a wave of flames.
+				</li>
+				<li><strong>Whitefire Staff</strong> (tier 10), <em>Judgement</em>: a burst of flames of the size it hurts.
+				</li>
+				<li><strong>Ashkeeper's Mantle</strong> (tier 10), <em>Ash Circle</em>: embers and smoke around you, instead of an arc.
+				</li>
+				<li><strong>All eight torches</strong> (tiers 0 to 7): the ground they leave burning is now charred, cracked and full of embers, with flames standing on it, instead of a red stain. The explosions of the <strong>Grave Torch</strong>, the <strong>Beacon Torch</strong> and the <strong>Widow's Torch</strong> are new too.
+				</li></ul>
+				<h3>Assassin</h3>
+				<ul>
+				<li><strong>Two Moons</strong> (tier 11), <em>Eclipse</em>: the moons leave a trail, and there is a real eclipse where they meet.
+				</li>
+				<li><strong>Borrowed Face</strong>, <strong>Hollow Face</strong>, <strong>Nobody's Face</strong> and <strong>The Three-Faced</strong> (tiers 8 to 11): the cut over the foe that owes you fills with light until the score is due, the blow of the past life is a real slash, and what reaches the others spins out like blades.
+				</li></ul>
+				<h3>Any class</h3>
+				<ul>
+				<li><strong>The Thankless Oar</strong> (Eternal Tier): the wave is a wave, and it moves.
+				</li>
+				<li><strong>Tier 11 rings with <em>Second Opinion</em></strong>: the attack that leaps to another foe is a spark that branches on the way.
+				</li></ul>
+				<h3>The Last Ferry</h3>
+				<ul>
+				<li><strong>The fare is gone.</strong> There is no item to hand over and nobody to talk to in the middle of the river: when the last wave falls the current dies, and he turns on you. He is always the real one, with his full spoils, his echo and the obelisk.
+				</li>
+				<li><strong>Two new waves.</strong> The third brings herons and midges, drawn to the lamp. The sixth is a <strong>Tow Beast</strong> that climbs aboard, with toads leaping around her.
+				</li>
+				<li>The other five waves and the fight itself are the same.
+				</li></ul>
+				<h3>Old Gullet</h3>
+				<ul>
+				<li><strong>He no longer freezes among the trees.</strong> A tree at his back used to blind him and swallow his shots, and one in the way could keep him walking for the whole fight. Now, when he can't reach you, he leaps over it.
+				</li>
+				<li><strong>The drum</strong> (new): he beats his own belly, and each beat sends out a ring of 18 shots. The beating also hurries his band.
+				</li>
+				<li><strong>The bones</strong> (new): he throws up what is left of his last supper, in three fans, each through the gaps of the one before.
+				</li>
+				<li><strong>The skulls</strong> that chase you are five instead of three, and <strong>the belly leap</strong> hurts 40% more.
+				</li>
+				<li><strong>Below half health</strong> everything lasts longer: a second volley of skulls, a second leap, a fifth beat of the drum and a fourth fan of bones.
+				</li>
+				<li>He calls for more goblins <strong>twice</strong> in the fight instead of once, and starts eating them at 75% health instead of 60%. Killing the chosen one before he swallows it still leaves him dizzy.
+				</li>
+				<li>Health from 3,300 to 4,400, and his common shot is stronger and faster.
+				</li>
+				<li>The same blindness could happen to every large creature of the mainland, and is fixed for all of them.
+				</li></ul>
+				<h3>Catacombs</h3>
+				<ul>
+				<li>One of the creatures down there has a new name: the <strong>Hollow Guard</strong>.
+				</li></ul>
+				<h3>The phoenix</h3>
+				<ul>
+				<li>She is as tall as a statue <strong>with its plinth</strong>, instead of towering over them. Her light and her embers are smaller to match. On the title screen, and on the day you set her free, she has the new size too.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.14.1">
+			<h2><a href="#v0.14.1">0.14.1</a> <span>The phoenix of the dawn</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.14.1.png"><img src="0.14.1.webp" width="1446" height="560" alt="The new phoenix in the hall: at rest, with her four wings open after an offering, and bowing" loading="lazy"></a>
+			<ul>
+			<li><strong>The phoenix has been redrawn from scratch.</strong> White and gold, four wings, and a sun that turns behind her head. She is now as tall as the statues around her.
+			</li>
+			<li><strong>The Assassin's step follows your feet, not your mouse.</strong> You go the way you are walking, and can keep your aim on the enemy while you leave.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.14.1</summary>
+				<h3 id="all-0.14.1">The phoenix</h3>
+				<ul>
+				<li>In the hall she is never still: the sun turns, her tail sways, she blinks, and now and then she settles her wings. Her light still grows with the feathers you have given her.
+				</li>
+				<li><strong>Give her a feather</strong> and she opens all four wings, the sun blazes, and then she bows to you.
+				</li>
+				<li>She has a new look in the matriarch's cage too, huddled under her own wings, and on the day you set her free.
+				</li>
+				<li>She is on the title screen as well, if your account has already freed her.
+				</li>
+				<li>Walk behind her and she turns translucent, like the statues, so you never lose sight of your character.
+				</li></ul>
+				<h3>The mask</h3>
+				<ul>
+				<li><strong>The step goes the way you are walking</strong>, for its full length: 44 px at tier 0, up to 76 at tier 11. It is only shorter when there is nowhere to stand at the end. If you are standing still, it goes the last way you walked. It used to go to the cursor, or to the back of the enemy under it.
+				</li>
+				<li><strong>Tiers 8 and 9</strong>: you still aim at a foe to put a past life at its back. Aimed at that foe again, the step is still free, once, and now takes you where you are walking instead of to its back.
+				</li>
+				<li><strong>Tiers 10 and 11</strong>: aimed at the foe that owes you, the mask still collects the score three times over. If you are walking, you step that way; if you are standing still, you stay where you are and only go unseen.
+				</li>
+				<li>Costs, reach, damage and the time you go unseen are the same.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.14.0">
+			<h2><a href="#v0.14.0">0.14.0</a> <span>The Assassin reborn</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.14.0.png"><img src="0.14.0.webp" width="1446" height="380" alt="The Assassin unseen in the smoke, the Full Circle, a past life collecting what it stored, and the Two Moons" loading="lazy"></a>
+			<ul>
+			<li><strong>The Assassin has been remade</strong> around two things: heavy damage on a single target, and never being where the enemy strikes. The price is health: no class has less.
+			</li>
+			<li><strong>The mask is now a step through walls.</strong> You vanish from one place, appear in another, and nobody sees you for 2 to 5 seconds.
+			</li>
+			<li><strong>From tier 8 on, a past life keeps the score.</strong> It stands at a foe's back, stores part of the damage you deal, and strikes with all of it at once.
+			</li>
+			<li><strong>No more flails.</strong> The Assassin throws blades at every tier: knives, daggers and short swords, from both hands.
+			</li>
+			<li><strong>Whoever you become again gets a new statue.</strong> Somebody is restoring the hall, one class at a time, and nobody saw a thing.
+			</li>
+			<li><strong>Potions no longer pile up.</strong> You carry up to 5 health and 5 mana potions on your belt, and any other takes a whole slot of the bag.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.14.0</summary>
+				<h3 id="all-0.14.0">Damage and health</h3>
+				<ul>
+				<li>Against one enemy, up close, the Assassin now deals <strong>about 10% to 35% more damage than the best of the other classes</strong>, depending on the tier. With full sets at level 40: 90 DPS at tier 4 (was 67), 324 at tier 7 (was 216), 539 at tier 8 (was 396), 1,730 at tier 10 (was 1,383) and 2,770 at tier 11 (was 2,130).
+				</li>
+				<li>Up close, the blades strike <strong>50% harder</strong> (was 35%): within 40 px of the target up to tier 7, and 48 px from tier 8 on.
+				</li>
+				<li><strong>Health went down by about a third</strong>: from 106 to 72 at level 1, and from 283 to 185 at level 40, before items.
+				</li>
+				<li>More Agility at every level, and the masks now give Agility instead of health.
+				</li></ul>
+				<h3>The mask, up to tier 7</h3>
+				<ul>
+				<li><strong>Aim, press, and you are there</strong>, through walls, enemies and shots. It only takes you where you could also have walked: no closed gate and no boss arena can be left this way.
+				</li>
+				<li><strong>Unseen</strong>: enemies go on attacking the place you left. It lasts 2 seconds at tier 0 and 4.5 at tier 7, and attacking does not reveal you. Bosses and mini-bosses find you in half the time. A new icon above your items shows how long is left.
+				</li>
+				<li><strong>It is a short step, and an expensive one</strong>: 44 px at tier 0 and 70 at tier 7 (the old leap was 56 to 84), for 60 to 80 mana (was 45). That is two thirds of your mana at the start, and there is never enough for two in a row.
+				</li>
+				<li>The step no longer hurts whoever is in the way. The damage it used to do is now in the blades.
+				</li>
+				<li>From tier 3 on you run 20% faster while unseen. From tier 4 on, a kill while unseen gives back 20 mana, once per step. The smoke that swallows shots is still there from tier 5 on, and so is the straw double, at tier 7.
+				</li></ul>
+				<h3>The past life, from tier 8 on</h3>
+				<ul>
+				<li><strong>Tier 8 and 9</strong>: aim at a foe and a past life stands at its back for 6 seconds, storing 60% of what you deal to it (68% at tier 9). Then it strikes with everything it stored, and half of that reaches whoever is near. It costs 136 mana (139 at tier 9).
+				</li>
+				<li>Aim at that same foe again and you step to its back, once, for free, and unseen for 2 seconds.
+				</li>
+				<li>If the foe dies first, what was stored falls on whoever is near it.
+				</li>
+				<li><strong>Tier 10</strong>: the past life never leaves. It stores 26% of what you deal to whoever you are striking, and collects every 5 seconds. For 150 mana you step to the foe's back and it collects at once, <strong>three times over</strong>.
+				</li>
+				<li><strong>Tier 11</strong>: the same, with three past lives, for 165 mana.
+				</li>
+				<li>Aimed at open ground, the mask is still the step through walls, for 84 to 112 mana.
+				</li></ul>
+				<h3>The new blades</h3>
+				<ul>
+				<li><em>Thresher's Blades</em> (tier 8) leave both hands at once and cross ahead of you. <em>Gibbet Dirks</em> (9) and <em>Morningstar Blades</em> (10) go three at a time. They reach 84 px, against 92 of the flail, and stop at the first enemy they hit.
+				</li>
+				<li><strong>Full Circle</strong> (tier 10): every fourth throw strikes twice as hard, and blades fly all the way round you, breaking the shots they meet.
+				</li>
+				<li><strong><em>The Two Moons</em></strong> (tier 11) are now thrown: they go through everyone and come back to your hands. With <strong>Eclipse</strong>, every fourth throw two more moons cross ahead of you and strike three times as hard where they meet.
+				</li>
+				<li>The flails you already have become the new blades of the same tier. Nothing is lost.
+				</li></ul>
+				<h3>The statues</h3>
+				<ul>
+				<li>In the hall, the statue of every class you have awakened now stands as if it had just been finished, each with its own stones, its own colors and its own plinth, and something in it that is alive.
+				</li>
+				<li><strong>The first time you come back after a class awakens, the view goes to its statue</strong> and shows you what was found. It happens once, and the interact key moves on. If your account already has the Assassin, it is waiting for you.
+				</li>
+				<li>The Ranger's and the Pyromancer's are already new when you first arrive. <strong>The falcon on the Ranger's wrist is a real one</strong>: it preens, it looks at whoever comes close, and now and then it goes for a turn over the hall and comes back.
+				</li>
+				<li>The Assassin's old statue, under the moss, has a new pose: the same one it has once somebody has restored it.
+				</li>
+				<li>Somebody leaves something fresh at the foot of each one: a lily, a candle, an apple or some bread. It changes from visit to visit.
+				</li>
+				<li>Orvar and Harl have been asked about it. You can ask them too.
+				</li>
+				<li><strong>The plinths say which number each one was in the order</strong>: Ysra was the Sixth Remembrance, Orren Vael the Eighth and Vesper Tane the Fourth. It is not a ranking: nobody was better for coming first.
+				</li></ul>
+				<h3>Potions and the belt</h3>
+				<ul>
+				<li><strong>The belt</strong> is new: two places in the bag window, under your jewels, for up to <strong>5 health and 5 mana potions</strong>. F and G drink from it, and the numbers at the foot of the screen count what is on it.
+				</li>
+				<li><strong>In the bag and in the chest, each potion takes a slot of its own.</strong> They used to go 5 to a slot. You can now carry more than 5 of a kind, if you give up the room.
+				</li>
+				<li>Walking over a potion fills the belt, and only the belt. With the belt full, it waits on the ground for you to take it, so your bag never fills up by accident. Fury, Ward and Haste potions have no place on the belt, so they always wait.
+				</li>
+				<li>Right-click a health or mana potion in the bag to put it on the belt. If the belt is full, you drink it.
+				</li>
+				<li>Phoenix feathers still go 50 to a slot.
+				</li>
+				<li><strong>Your save is safe.</strong> The potions in your bag go to the belt first, then one to a slot, then to the chest. Piles already in the chest stay as they are, and you take from them one by one.
+				</li></ul>
+				<h3>The man of straw</h3>
+				<ul>
+				<li><strong>C stops the count</strong>, and your DPS stays frozen above his head for as long as you like. Before, it only stopped after 3 seconds without a blow, which never came for a Ranger whose beast kept biting. Press it again to start over.
+				</li></ul>
+				<h3>The title screen</h3>
+				<ul>
+				<li><strong>It now shows your own hall</strong>, as it is in the save you played last: the new statues are there, in color, and so is the man of straw on the terrace. The lit forge, the phoenix, the dry floor and the open ring already were.
+				</li>
+				<li>A statue you haven't been shown yet stays in the dark until you go home and see it.
+				</li></ul>
+				<h3>The cursor</h3>
+				<ul>
+				<li>The mouse has a cursor of its own: <strong>a phoenix feather</strong> that points with its quill, on every screen and window, and <strong>a small star to aim with</strong> in play, open in the middle so that it never hides what you are aiming at. Both grow with the window.
+				</li></ul>
+				<h3>In our tests</h3>
+				<ul>
+				<li>With our bot: Skein, at level 32 with tier 7, in 91 seconds (was 148), with 7 victories in 8. Auger, with the same gear, in 113 seconds (was 195), with 8 in 8 (was 5).
+				</li>
+				<li><strong>The Ferryman is hard on so little health.</strong> With tier 9 the bot won only 3 of 12, against 5 of 6 with the Ranger. It never uses the step to attack, and you can. With tier 10 it won 3 of 3.
+				</li></ul>
+				<h3>Fixed</h3>
+				<ul>
+				<li>Orvar no longer starts talking over your open bag or chest when he has news. He waits beside you until you close it.
+				</li>
+				<li>The description of the Assassin's knives did not say how much harder they strike up close: it read &quot;Strikes % harder&quot;.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.13.0">
+			<h2><a href="#v0.13.0">0.13.0</a> <span>The hall comes back to life</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.13.0.png"><img src="0.13.0.webp" width="1446" height="380" alt="Orvar with his coffee, his broom and his staff, and the man of straw on the terrace" loading="lazy"></a>
+			<ul>
+			<li><strong>Orvar lives in the hall.</strong> He walks around, stops for a coffee, sweeps the floor and studies his own staff.
+			</li>
+			<li><strong>The hall gets better as you beat the bosses</strong>, and this is the first improvement: once Auger, the sand worm, falls, there is something new on the hall.
+			</li>
+			<li><strong>A man of straw to train on.</strong> Hit him with everything you have: he never falls, and your DPS shows above his head.
+			</li>
+			<li><strong>Skein's web finally means something.</strong> While the phoenix is covered, the spider cannot be hurt: tear the web open, and the phoenix stuns her.
+			</li>
+			<li><strong>The way out of the den sounds like the forest it leads to</strong>, dark and far away, and no longer like the sea.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.13.0</summary>
+				<h3 id="all-0.13.0">The hall</h3>
+				<ul>
+				<li>Orvar goes everywhere from the ring to the terrace. Come close while he is walking and he stops for a few seconds, in case you want to talk. Talking never spoils what he was doing: he goes back to it.
+				</li>
+				<li>The first time you enter the hall after beating Auger, he comes to you with the news. If your account has already beaten the worm, that is the next time you go home.
+				</li>
+				<li>The two puddles and the rubble on the terrace are gone for the whole account, forever. Orvar and Harl have new things to say about it.
+				</li></ul>
+				<h3>The man of straw</h3>
+				<ul>
+				<li>He stands on the terrace, by the steps to the boat, and is marked on the map.
+				</li>
+				<li>Above his head: your <strong>DPS</strong>, the damage and the time of this count, and your best of the visit. The best only counts from 3 seconds on.
+				</li>
+				<li>The count starts with your first blow and ends after 3 seconds without one. The last result stays there until you strike again.
+				</li>
+				<li>Everything counts: shots, specials, beasts, shades, fire and venom. Bosses' icons show above him too.
+				</li></ul>
+				<h3>Skein, the matriarch</h3>
+				<ul>
+				<li><strong>The second act is now about the web.</strong> Before, breaking it did nothing: she covered the cage again at once. Now she takes no damage while the web is up, and only its fall ends the act.
+				</li>
+				<li>The web has 40% of her health. As it tears, it opens holes and the light of the cage leaks out.
+				</li>
+				<li>When it falls, the phoenix's fire <strong>stuns her for 3.5 seconds</strong> and takes her health down to 40%.
+				</li>
+				<li>The phoenix's fire now interrupts whatever she is doing, for 1.2 seconds, and no longer only some of her moves.
+				</li>
+				<li>Beasts, shades and shots that seek a target go for the web while she cannot be hurt.
+				</li>
+				<li>With our bot, at level 32 with tier 7: the Ranger won 6 of 8, as before, the Pyromancer 7 (was 6) and the Assassin 8 (was 3). The fight is a quarter to a third shorter.
+				</li></ul>
+				<h3>Fixed</h3>
+				<ul>
+				<li><strong>Changing the skin of one character changed it for all of them.</strong> Each one now wears their own, and it is remembered. The titles still open skins for the whole account. Your living characters keep the skin the account was using; whoever is born from now on starts with the Mortal one.
+				</li>
+				<li>The Assassin's flail, from tier 8 on, could not reach the web from most sides of the cage.
+				</li>
+				<li>Swapping an open tier 8, 9 or 10 grimoire for the tier 11 one broke the row of effects above the items.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.12.0">
+			<h2><a href="#v0.12.0">0.12.0</a> <span>Portals to the dungeons</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.12.0.png"><img src="0.12.0.webp" width="1446" height="560" alt="The three portals: the cocoon of the Gloamwood, the glass of the desert and the black water of Thornferry" loading="lazy"></a>
+			<ul>
+			<li><strong>Dungeons no longer have a door on the map.</strong> The Matriarch's Den, the Last Oasis and the Last Ferry now open where you kill: anything that dies in the Gloamwood, the desert or Thornferry may leave a portal behind.
+			</li>
+			<li><strong>Each portal is its own thing</strong>: a cocoon that tears open from the inside, a blade of glass with the oasis behind it, a pool of black water under a lit lantern. They open, they move, they fade, and they pull you in.
+			</li>
+			<li><strong>1% from common creatures, 5% from the big ones, 15% from mini-bosses</strong>, and never too much bad luck: after enough deaths, the next one is certain.
+			</li>
+			<li><strong>No boss and no mini-boss shows where it is about to strike anymore.</strong> No lines, circles, cones or stripes on the ground: read the pose and the sound of the boss itself.
+			</li>
+			<li><strong>The Tidecaller swims.</strong> The naga of the Ranger's tier 11 bolt has a new body, a tail that follows her and a waterspout made of real water.
+			</li>
+			<li><strong>The Pyromancer's flames visibly leap</strong> from whoever dies to whoever is near, and <strong>the Ranger's beasts strike more softly</strong>.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.12.0</summary>
+				<h3 id="all-0.12.0">Portals</h3>
+				<ul>
+				<li>A portal opens where the creature fell and <strong>stays for 2 minutes</strong>. In the last 15 seconds it loses its light. Only one can be open at a time.
+				</li>
+				<li><strong>It is certain after 150 deaths in the same region without one</strong>, on the same visit to the mainland. Until your account has beaten the boss of that region, 60 are enough. The way to a dungeon and back does not reset the count; going home does.
+				</li>
+				<li>On average that is a portal every 70 kills or so, or every 42 before the first victory. Fortune does not change it.
+				</li>
+				<li>Stand on it and press the use key. <strong>With something hunting you, hold the key for half a second</strong>, so that nobody leaves a fight by accident. Nothing hurts you while it takes you.
+				</li>
+				<li>It shows on the map and on the minimap from anywhere, has a sound of its own, and never stops or hides a shot. Whoever walks behind it, you or an enemy, can be seen through it.
+				</li>
+				<li><strong>You come back to the same spot of the same map</strong>, and the portal closes behind you. After the boss falls, the way out opens close by. To fight it again, find another portal.
+				</li>
+				<li>If you die or go home from inside, the portal is lost.
+				</li>
+				<li>The runes of the curtain take the color of the portal.
+				</li>
+				<li>The Catacombs did not change: the stair in the temple is still there.
+				</li></ul>
+				<h3>What is left of the old entrances</h3>
+				<ul>
+				<li>The mouth of the den is sewn shut, the two pillars in the desert have only sand between them, and the last boards of Thornferry's jetty hang over the water. All three are still on the map, and still have something to say.
+				</li>
+				<li>The Test slot's Admin tab has a new switch, <em>Rifts</em>: every death on the mainland opens a portal.
+				</li></ul>
+				<h3>Bosses without marks on the ground</h3>
+				<ul>
+				<li>Every strong blow, in all fifteen fights, has a pose and a sound of its own. Learn them: dying is how it is done.
+				</li>
+				<li>What comes from above or from below is really there: coins, webs, eggs, seeds, hooks and feet are things you can see coming, not a circle that fills up.
+				</li>
+				<li>Fire, webs, roots and sinking sand that are <strong>already there</strong> are still drawn: they are the danger, not a warning.
+				</li>
+				<li>Things in the air only have a small dark shadow under them, with no color and no edge.
+				</li>
+				<li>Common creatures still show their aim. There are many of them at once.
+				</li>
+				<li>The damage of the blows is the same, and in our tests the Ferryman is as hard as before: 9 victories in 12 with a tier 9 Ranger, against 8 in 12. But our bot knows where a blow lands without seeing it, and you don't: <strong>expect them to be harder until you know them</strong>.
+				</li></ul>
+				<h3>The Ferryman</h3>
+				<ul>
+				<li><strong>The hook is thrown for real.</strong> The irons fly with their ropes for about a third of a second, and only what they touch gets dragged.
+				</li>
+				<li>He puts his weight on one side before the ferry heels. The river piles up behind the rail, then crosses the deck in one wave that strikes once, as it reaches you.
+				</li>
+				<li>The coins leave his hand in arcs. The oar turns over his head, faster and faster, before the whirl.
+				</li></ul>
+				<h3>The other bosses</h3>
+				<ul>
+				<li><strong>The Forgotten Warden</strong>: his eyes blaze before the beam, he raises both fists before the slam, with the pebbles rising around him, and crouches before the leap.
+				</li>
+				<li><strong>Aldemar, the Exiled King</strong>: open arms before the ring, sword held high before the tide, and the sea sprays along the whole wall it comes from.
+				</li>
+				<li><strong>Mawkin</strong>: the vile fire is thrown as seeds, he plunges his arms into the ground before the roots, whose tips show, and the scythe goes up over his hat half a second before it falls.
+				</li>
+				<li><strong>Skein</strong>: she rears up before the rush and flattens herself before the drop. Webs fly in arcs, and the eggs fall from the ceiling.
+				</li>
+				<li><strong>Auger</strong>: his throat glows before the blast, he rises to his full height before he slams down, and the sand boils where he or his tail will come out. His rings of shots sprout from the sand, and hurt no one for the first 0.6 seconds.
+				</li></ul>
+				<h3>Mini-bosses</h3>
+				<ul>
+				<li><strong>The desert's shotguns no longer paint a cone.</strong> Bellmouth shoulders the gun, and it clicks when the aim locks; the Mirage stretches its arms, and so do its copies; Quillback raises every quill. Being right against the barrel still kills from full health.
+				</li>
+				<li>Old Gullet, Hollowhorn, the Moonless, Grandmother Croak, the Lamplighter and the Long Fisher have their own poses too: the wide mouth before the tongue, the lowered antlers, the folded wings of the dive, the lanterns that flare before they burst.
+				</li>
+				<li><strong>The Long Fisher now walks on the legs it always seemed to have</strong>: each foot can be seen rising and coming down on you, and its neck shoots out and back.
+				</li></ul>
+				<h3>Pyromancer</h3>
+				<ul>
+				<li>When someone dies in the grimoire's fire, from tier 8 on, the body burns away in the color of the flames, a ring opens on the ground <strong>as far as the flames really reach</strong>, and a tongue of fire arches to each foe that receives them. The more flames, the larger it is.
+				</li>
+				<li>The marks under whoever receives them light one by one, larger for half a second. On a boss, the icon above its head blinks.
+				</li>
+				<li>Each step of a chain reaction sounds a little higher. With no one near, only a faint ring opens.
+				</li>
+				<li>The rule is the same: the flames pass at once, and only the drawing takes 0.2 seconds to arrive.
+				</li></ul>
+				<h3>The Tidecaller</h3>
+				<a class="picture" href="0.12.0-tidecaller.png"><img src="0.12.0-tidecaller.webp" width="900" height="506" alt="The Tidecaller and her new waterspout, in Thornferry" loading="lazy"></a>
+				<ul>
+				<li><strong>She no longer stutters.</strong> She gathers and loses speed little by little and keeps your pace, a little behind you, on the side you are leaving. Before, she stopped and started again some 13 times a second.
+				</li>
+				<li><strong>Her tail is a real one</strong>: it passes where she has passed, waves with her speed, and coils under her when she stops.
+				</li>
+				<li>She sees trees and rocks coming and goes around them, instead of bumping into them and being left behind.
+				</li>
+				<li>She turns around before going the other way, instead of flipping from one frame to the next, and waits for you to go by when you turn back.
+				</li>
+				<li>Left too far behind, or held by something for more than a second, she dives and comes up beside you.
+				</li>
+				<li><strong>The waterspout is new from top to bottom</strong>: dark water of the marsh with pale foam, which rises from a whirlpool, turns with fish, reeds and branches around it, falls apart and leaves a puddle that dries. The light and the weather of the place fall on it, and whoever is behind it, you or an enemy, can be seen through it.
+				</li>
+				<li>The water she throws leaves the points of the trident, leaps from foe to foe in arcs, and splashes on each one.
+				</li>
+				<li>Only the looks and the way she moves changed: damage, reach, mana and how often she throws are the same.
+				</li></ul>
+				<h3>Ranger</h3>
+				<ul>
+				<li>The beasts' bites now sound at 40% of the volume of your hits, and a little deeper. Charges, the bear's paw and the gorilla's fists, at 60%.
+				</li>
+				<li>Two hits at the same instant count as one sound, and the beast's used to swallow yours. They are now counted apart.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.11.0">
+			<h2><a href="#v0.11.0">0.11.0</a> <span>New items, Memory Tier 11 and the Thankless Oar</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.11.0.png"><img src="0.11.0.webp" width="1440" height="810" alt="The Tidecaller and her waterspout, in Thornferry" loading="lazy"></a>
+			<ul>
+			<li><strong>Memory Tier 11 is here</strong>: ten new pieces for the three classes, each with a drawing, a shot and a power of its own. A full set hits about one and a half times as hard as a full tier 10.
+			</li>
+			<li><strong>It only drops in Thornferry</strong>: 8% from the Ferryman and 1% from each of the marsh's mini-bosses.
+			</li>
+			<li><strong>A second Eternal Tier item</strong>: <em>The Thankless Oar</em>, a staff that only the Ferryman leaves behind. Its wave goes out, and comes back.
+			</li>
+			<li><strong>Think twice before you pay the fare.</strong> Whoever pays leaves the best of his spoils on the boat.
+			</li>
+			<li><strong>A new wall in the Ferryman's fight</strong>: six rows of the light he throws, and one way through.
+			</li>
+			<li><strong>No more health bars on bosses.</strong> Their name and your current echo stay at the top of the screen.
+			</li>
+			<li><strong>Places change behind a curtain.</strong> The game no longer freezes at the door of a dungeon, and nobody sees the night and the rain being put in place.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.11.0</summary>
+				<h3 id="all-0.11.0">Ranger</h3>
+				<ul>
+				<li><strong><em>Thunderhead</em></strong>, crossbow. <em>Skyfall</em>: each bolt pins a charge on the foe, up to five. On the fifth, lightning strikes for 3 times the bolt, and half of it finds everyone else who is charged.
+				</li>
+				<li><strong><em>Tidecaller</em></strong>, spirit bolt. A naga takes the Dawnhound's place and never leaves your side. Her water skips across up to five foes, 15% weaker each time; with only one around, it goes back to her trident and strikes once more. Loose the bolt, for 140 mana, and a <strong>waterspout</strong> rises where you aim for 4 seconds: it drags lesser foes in, and splits in three every orb that crosses it.
+				</li></ul>
+				<h3>Pyromancer</h3>
+				<ul>
+				<li><strong><em>The Fallen Star</em></strong>, staff. <em>Starfall</em>: every sixth hit calls a star down on the foe. The ground shows where, and 0.8 seconds later it lands for 4 times the blow on all near, 10% more for each flame the foe bears.
+				</li>
+				<li><strong><em>The Book With Hands</em></strong>, grimoire. Its fire is rose, it never closes, and your hits light up to four flames instead of three. Read aloud, for 340 mana, a <strong>hand of fire</strong> closes where you aim: 2,250 damage, lesser foes held for a second and a half, and everyone inside burning as much as the most lit of them. A boss gets all four flames at once.
+				</li>
+				<li><strong><em>First Snow</em></strong>, mantle. <em>Hush</em>: when you are hurt, the next three shots fall as ice, and everything within 120 px but bosses slows by 60% for 2 seconds, <strong>shots included</strong>. Every 50 seconds. <em>Borrowed Breath</em>: each foe that dies burning returns 12 mana.
+				</li></ul>
+				<h3>Assassin</h3>
+				<ul>
+				<li><strong><em>Two Moons</em></strong>, flail. <em>Eclipse</em>: every fourth blow, a white moon and a black one leave by your sides and cross ahead of you. 1.5 times the blow along the way, 3 times where they meet, and they break the shots they touch.
+				</li>
+				<li><strong><em>The Three-Faced</em></strong>, mask. Three past lives instead of one: they stand around whoever you strike, and each repeats 20% of your blows. You trade places with the one nearest your cursor.
+				</li></ul>
+				<h3>For more than one class</h3>
+				<ul>
+				<li><strong><em>Wyrmhide Coat</em></strong>, leather, for the Ranger and the Assassin. <em>Dragonline</em>: every fifth attack sends fire along the ground for 2.2 times the blow, and leaves embers. <em>Molten Scales</em>: when you are hurt, three scales eat a shot each and fly back, burning, at whoever fired it. Every 50 seconds.
+				</li>
+				<li><strong><em>Orrery Band</em></strong>, ring, with one of five new powers: <em>Second Opinion</em>, <em>Last Rites</em>, <em>Overflow</em>, <em>Giantsbane</em> or <em>Exact Change</em>.
+				</li>
+				<li><strong><em>The Caged Heart</em></strong>, necklace, with one of five new powers: <em>Slow Wound</em>, <em>Close Call</em>, <em>Loose Feet</em>, <em>Still Water</em> or <em>Stormproof</em>.
+				</li>
+				<li>A tier 11 power <strong>takes the place</strong> of the tier 10 one on that piece. They never add up.
+				</li></ul>
+				<h3>The Thankless Oar</h3>
+				<ul>
+				<li><strong>Eternal Tier staff</strong>, from the Ferryman alone, in 2% of the victories over him. Stronger than the staff of tier 10, weaker than that of tier 11.
+				</li>
+				<li>It throws one wave instead of two shots. The wave goes through everyone, turns around at the end of its reach or at a wall, and <strong>comes home to you, striking again</strong>. <em>There and Back</em>: each wave that hit someone pays 2 mana.
+				</li>
+				<li>It has what no other staff gives: <strong>30 Vigor, 110 health and 20% mana recovery</strong>, besides 34 Wisdom.
+				</li></ul>
+				<h3>The fare</h3>
+				<ul>
+				<li>Whoever pays the Ferryman gets no tier 11 and no oar, just as there was already no tier 10. The window where he asks for it drops a hint.
+				</li>
+				<li>He still falls the same way. With a full tier 11 set he falls faster: in about 35 to 46 seconds in our tests, against 48 to 61 with tier 10.
+				</li></ul>
+				<h3>The Ferryman's fight</h3>
+				<ul>
+				<li>The low boughs that crossed the deck are gone, and so are the colored marks on the boards that went with them. In their place comes <strong>a wall of light: six rows of the same cyan shots he throws</strong>, from rail to rail, with a single opening. Nothing tells you where it is. Look at the wall.
+				</li>
+				<li><strong>Don't try to walk through it.</strong> Each row strikes on its own, for 150 before defense: all six take about 700 of the 728 health of a tier 9 Ranger, kill a Pyromancer of the same tier, and still cost 60% of a full tier 11.
+				</li>
+				<li>It comes as often as the boughs did, and still in pairs from the second act on. He no longer heels the deck or throws the hook while a wall is about to reach you. The rest of the fight is the same, and in our tests just as hard: 8 victories in 12 with a tier 9 Ranger, before and after.
+				</li>
+				<li>His name and echo now show during the fight. They were missing, there and in any place without a minimap.
+				</li></ul>
+				<h3>Bosses</h3>
+				<ul>
+				<li><strong>No boss has a health bar anymore</strong>, mini-bosses included. How the fight is going shows in the fight. The name stays at the top, with the echo your class is on and, from echo 100, the extra damage.
+				</li></ul>
+				<h3>From one place to the next</h3>
+				<ul>
+				<li>A dark curtain with a circle of runes now covers every change of place: dungeons, temple, hall, mainland, and leaving the refuge. It lasts <strong>2 seconds</strong>, a little more only when the place isn't ready yet.
+				</li>
+				<li><strong>The freeze is gone.</strong> Going into the ferry for the first time used to stop the game for 2.7 seconds, and coming back to the mainland, for almost 2, every time. That work is now done in the background, behind the curtain.
+				</li>
+				<li>Night, rain, fog and dark water are already there when it lifts. The same goes for traveling by the obelisks.
+				</li>
+				<li>While the curtain is down nothing can hurt you, and nothing you press counts.
+				</li></ul>
+				<h3>Also new</h3>
+				<ul>
+				<li>Tier 11 is the first with a golden, shining frame. It falls in the arcane sack, and shows on the map.
+				</li>
+				<li>The forge takes it: five pieces of tier 11 become one of the kind you choose.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.10.0">
+			<h2><a href="#v0.10.0">0.10.0</a> <span>Night over the marsh, sandstorms, and damage that falls</span></h2>
+			<p class="date"><time datetime="2026-12-27">December 27, 2026</time></p>
+			<a class="picture" href="0.10.0.png"><img src="0.10.0.webp" width="1440" height="810" alt="The Ferryman, at night, in the rain" loading="lazy"></a>
+			<ul>
+			<li><strong>Download and open.</strong> The game is a single file now, and you no longer need Godot to play it.
+			</li>
+			<li><strong>Thornferry now belongs to the night.</strong> It never stops raining there, and your lantern is lit.
+			</li>
+			<li><strong>New water and rain</strong> in the whole game: ragged shores, a bottom you can see, lamps reflected in the dark, puddles and the sound of it.
+			</li>
+			<li><strong>Sandstorms</strong> sweep the desert for one to two minutes, and you take 20% more damage until the wind drops.
+			</li>
+			<li><strong>Everything in effect on you shows above your items</strong>, green for what helps and red for what hurts, with a description when you hover.
+			</li>
+			<li><strong>Damage numbers fall</strong> in an arc, and fast attacks come down in a cascade.
+			</li></ul>
+			<details>
+				<summary>Everything in 0.10.0</summary>
+				<h3 id="all-0.10.0">Thornferry, at night</h3>
+				<ul>
+				<li><strong>It is always night in the marsh, and it always rains</strong>: in Thornferry, on The Sunken Road and aboard the Last Ferry. The Wet Meadows, on the way there, are the dusk.
+				</li>
+				<li><strong>Your lantern lights up there</strong>, so the Lantern upgrade now matters in the open too. The posts, the jetty and the shots light the rest, and a little moonlight comes through the clouds.
+				</li>
+				<li>The numbers of the marsh didn't change: same foes, same damage, same drops.
+				</li></ul>
+				<h3>Water</h3>
+				<ul>
+				<li><strong>The shoreline is no longer made of squares.</strong> Sand and mud end in a ragged, wet edge, on the island, on the mainland and in the marsh.
+				</li>
+				<li><strong>You can see the bottom</strong> in the shallows, with the net of sunlight moving over it, foam that comes and goes, and waves with a lit side and a dark one out at sea.
+				</li>
+				<li><strong>Lamps are reflected</strong> in the water at night, broken up by the ripples.
+				</li>
+				<li>Still water, in the forest and the marsh, is dark, has no surf, and has weed by the banks.
+				</li></ul>
+				<h3>Rain</h3>
+				<ul>
+				<li>Drops at three depths, tied to the world, that <strong>take the light of whatever they fall past</strong>: at night you see the rain around the lamps.
+				</li>
+				<li><strong>It lands:</strong> splashes on the ground, rings on the water. The ground gets wet little by little, gathers puddles that reflect the lamps, and dries in about 45 seconds.
+				</li>
+				<li>Rain has a <strong>sound</strong> now. Inside the hall you hear it on the roof.
+				</li>
+				<li>The summer shower of the other places starts thin, thickens, stops and comes back. It no longer rains in the desert, nor inside the hall.
+				</li>
+				<li>Drawing and sound only: rain changes nothing in the fight.
+				</li></ul>
+				<h3>Sandstorms in the desert</h3>
+				<ul>
+				<li>Every few minutes in the desert, <strong>a storm rises for one to two minutes</strong>. Six seconds before, you are told.
+				</li>
+				<li>While it blows, <strong>you take 20% more damage</strong> anywhere in the desert. Walk out and the penalty is gone, but the storm goes on without you.
+				</li>
+				<li>The first one comes after 1 to 3 minutes in the desert; the next ones, 3.5 to 6.5 minutes apart. That clock only runs while you are there.
+				</li>
+				<li>Not in the Last Oasis: the storm there belongs to Auger.
+				</li></ul>
+				<h3>What is in effect on you</h3>
+				<ul>
+				<li><strong>A row of icons right above your items</strong> shows everything in effect: <strong>red frame for what hurts, green for what helps</strong>. The icon darkens as time runs out, with the seconds on the corner.
+				</li>
+				<li><strong>Rest the mouse on an icon</strong> and it says what it does. The icons don't get in the way of shooting.
+				</li>
+				<li>Potions, the grimoire's fire and the items' powers moved there from beside the health bar. <em>Rooted</em> and <em>Webbed</em>, which had no icon, now have one.
+				</li>
+				<li>The sack on the ground and the hints above it moved up a little to make room.
+				</li></ul>
+				<h3>Download and open</h3>
+				<ul>
+				<li>The game comes as <strong>one file</strong>, <em>Born Before.exe</em>: download it, open it, play. Your saves are the same as before, in the same place.
+				</li>
+				<li><strong>The title screen shows the version</strong>, in the lower corner. The patch notes go by the same number.
+				</li>
+				<li>The game is in <strong>alpha</strong>, and the <strong>Test slot</strong>, at the end of <em>Saves</em>, is there for whoever wants to try things out: any level, any item, any boss's echoes, without touching the other saves.
+				</li></ul>
+				<h3>Damage numbers</h3>
+				<ul>
+				<li><strong>Damage now falls</strong>: the number lands large on the target, hops, and drops in an arc away from you, shrinking. Fast attacks come down in a cascade. The damage you take falls too, behind you. This one is on trial.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.9.0">
+			<h2><a href="#v0.9.0">0.9.0</a> <span>Thornferry, the marsh, and the Last Ferry</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The north is open. Past the Wet Meadows the river spreads out, the houses climb onto stilts, and the road to Harrowmere goes under water.</p>
+			<details>
+				<summary>Everything in 0.9.0</summary>
+				<h3 id="all-0.9.0">The marsh</h3>
+				<ul>
+				<li><strong>Two regions</strong>, <em>Thornferry</em> and, deeper in, <em>The Sunken Road</em>, between the Gloamwood and the desert. It is harder than both: foes have about twice the health and hit for 82 to 108 instead of 40 to 70.
+				</li>
+				<li><strong>The ground takes part.</strong> Bog slows you down, pools hold your feet but not your shots, and reeds hide nothing and block nothing.
+				</li>
+				<li><strong>Places to find:</strong> the village on stilts, where one or two of the houses are not houses; the jetty; the false harbor, a row of lanterns that leads into the bog; the eel yards; and the sunken toll of the King's Causeway. All of them go on the map, with the fourth obelisk, which wakes when the Ferryman falls.
+				</li>
+				<li><strong>Nine creatures:</strong> Rope Toads, Harbor Wisps that pretend to be lanterns, Unpaid Passengers, Grey Fishers with a beak that draws a line first, Midge Clouds, Tow Beasts, Drowned Rowers (only aboard the ferry), the <strong>Candlewife</strong>, who heals and hurries whoever is around her, and <strong>the House That Got Up</strong>.
+				</li></ul>
+				<h3>Three mini-bosses</h3>
+				<p>Two at a time roam the marsh, as always.</p>
+				<ul>
+				<li><strong>Grandmother Croak</strong> licks along a marked lane. Whoever is caught gets dragged into her mouth: hurt her enough in there and she gags, or take the bite.
+				</li>
+				<li><strong>The Lamplighter</strong> hangs lanterns in the air, and each one shoots on its own until you break it. With three up, he pulls a line of fire from every one of them to you. Break them all and he is in the dark, taking 35% more damage.
+				</li>
+				<li><strong>The Long Fisher</strong>, a heron taller than a house, fights with its feet: each step is a circle on the ground, always a little ahead of you.
+				</li></ul>
+				<h3>The Last Ferry: 4 feathers out of 10</h3>
+				<p>The dungeon starts at the jetty, and all of it happens <strong>on the deck of a ferry that is moving down the river</strong>.</p>
+				<ul>
+				<li><strong>The crossing:</strong> five waves come aboard from the water, from both banks and from the air. One of the houses wades beside you.
+				</li>
+				<li><strong>The fare:</strong> in the still water, he stops rowing and asks for it: <strong>any one item from your bag</strong>. Not potions; he does not drink.
+				<ul>
+				<li><strong>Pay</strong>, and you fight him in a better mood: 55% of the health, 80% of the strength. He leaves less behind, with no tier 10 and no echo, and the obelisk stays dark.
+				</li>
+				<li><strong>Refuse</strong>, and you fight the real one.
+				</li></ul>
+				</li>
+				<li><strong>The Ferryman</strong> has 58,000 health and three acts:
+				<ul>
+				<li>He sweeps with the oar, throws the boat hook, and his lantern burns lines across the deck. <strong>Low boughs</strong> come from the bow, with one gap to stand in, and the whole ferry <strong>heels over</strong>: run to the high side.
+				</li>
+				<li>Between acts four drowned rowers pull for the <strong>weir</strong>. Stop them all within 19 seconds and he is dazed, taking 50% more damage; otherwise everybody goes over the falls.
+				</li>
+				<li>In the last act bow and stern <strong>go under</strong>, he takes his hat off, and the lamp walks by itself.
+				</li></ul>
+				</li>
+				<li>Measured with the bot in a full tier 9 set: <strong>about 2 minutes</strong> of fight, and it wins 9 times out of 12.
+				</li></ul>
+				<h3>What it leaves behind</h3>
+				<p>In the marsh there are fewer items than in the other regions, but <strong>most of them are tier 9 or 10</strong>.</p>
+				<div class="table"><table><thead>
+				<tr><th>From</th><th>Tier 8</th><th>Tier 9</th><th>Tier 10</th></tr>
+				</thead><tbody>
+				<tr><td>Common creatures</td><td>1.5%</td><td>2.3 to 2.8%</td><td>0.2 to 0.3%</td></tr>
+				<tr><td>Big creatures, on top of that</td><td></td><td>3.8 to 4.4%</td><td>1.0 to 1.5%</td></tr>
+				<tr><td>Mini-bosses</td><td>about 1</td><td>about 1</td><td><strong>8%</strong></td></tr>
+				<tr><td>The Ferryman</td><td>1</td><td>1 or 2</td><td><strong>30%</strong></td></tr>
+				<tr><td>The Ferryman, paid</td><td>1 or 2</td><td>50%</td><td>never</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li>Tier 10 from mini-bosses and from the Ferryman is an exact chance. From the creatures it is an ordinary drop, and Fortune counts.
+				</li>
+				<li><strong>Feathers:</strong> 2 to 4 from the Ferryman, and 25% from the marsh's mini-bosses (15% elsewhere).
+				</li></ul>
+				<h3>Fixes</h3>
+				<ul>
+				<li>A mini-boss could get boxed in between trees while no one was near and stay there for the whole visit. Now it finds its way out.
+				</li>
+				<li>Large creatures could show up right on top of a tree or a rock, because only the corners of the place were checked.
+				</li>
+				<li>The forest and the desert no longer have a barrier to the north: they open into the marsh. The barrier still holds the far edge of the three regions.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.8.0">
+			<h2><a href="#v0.8.0">0.8.0</a> <span>Rings and necklaces</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The five gems are gone. In their place there is <strong>one ring and one necklace</strong>, and no two are alike.</p>
+			<details>
+				<summary>Everything in 0.8.0</summary>
+				<h3 id="all-0.8.0">Every piece rolls its own affixes</h3>
+				<ul>
+				<li><strong>The ring takes care of the attack</strong>, and <strong>the necklace, of survival</strong>. Each one rolls from its own list and never repeats an affix.
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Only on rings</th><th>Only on necklaces</th><th>On both</th></tr>
+				</thead><tbody>
+				<tr><td>Strength</td><td>Vigor</td><td>Health</td></tr>
+				<tr><td>Dexterity</td><td>Defense</td><td>Mana</td></tr>
+				<tr><td>Wisdom</td><td>Health recovery %</td><td><strong>Fortune %</strong></td></tr>
+				<tr><td>Mana recovery %</td><td>Movement speed %</td><td></td></tr>
+				</tbody></table></div>
+				<ul>
+				<li><strong>How many:</strong> 1 at tier 0, 2 from tier 1 to 4, 3 from tier 5 on.
+				</li>
+				<li><strong>At tier 10 there is also a power</strong>, rolled too: <em>Kindling</em>, <em>Far Hand</em> or <em>Echoing Cast</em> on rings, <em>Long Stride</em> or <em>Second Heart</em> on necklaces.
+				</li>
+				<li><strong>The tier says how good it can be.</strong> The description shows the range of each affix beside its value, and what you gain and lose against what you are wearing. A perfect tier 7 matches an average tier 8.
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Range</th><th>Attribute</th><th>Health</th><th>Mana</th><th>Mana recovery</th><th>Health recovery</th><th>Speed</th><th>Defense</th><th>Fortune</th></tr>
+				</thead><tbody>
+				<tr><td>M2</td><td>3 to 5</td><td>9 to 15</td><td>5 to 8</td><td>4 to 6%</td><td>7 to 11%</td><td>2 to 4%</td><td>1 to 2</td><td>3 to 5%</td></tr>
+				<tr><td>M5</td><td>8 to 14</td><td>33 to 55</td><td>17 to 28</td><td>8 to 13%</td><td>14 to 24%</td><td>5 to 9%</td><td>2 to 4</td><td>7 to 11%</td></tr>
+				<tr><td>M8</td><td>20 to 33</td><td>87 to 145</td><td>44 to 73</td><td>15 to 25%</td><td>29 to 48%</td><td>10 to 16%</td><td>5 to 8</td><td>11 to 19%</td></tr>
+				<tr><td>M10</td><td>34 to 56</td><td>156 to 260</td><td>78 to 130</td><td>23 to 38%</td><td>47 to 78%</td><td>14 to 23%</td><td>8 to 13</td><td>15 to 25%</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li><strong>22 new drawings</strong>, one ring and one necklace per tier, each with a name and a quote of its own: from the <em>Twine Ring</em> and the <em>Knotted Cord</em> to the <em>Sunrise Band</em> and the <em>Dawnstar Pendant</em>.
+				</li></ul>
+				<h3>Fortune</h3>
+				<p>A new number, only on jewels: foes leave more items behind.</p>
+				<ul>
+				<li>It multiplies the chance: with +30%, an item that dropped 10% of the time drops 13%.
+				</li>
+				<li>It counts for items from any enemy, boss or echo. <strong>Not</strong> for potions, feathers, tier 10 or the Eternal Tier, whose chances are exact.
+				</li>
+				<li><strong>What counts is the least Fortune you wore while striking that foe.</strong> Putting the lucky ring on for the last blow does nothing.
+				</li>
+				<li>The total shows in the bag, below Light.
+				</li></ul>
+				<h3>The forge and the drops</h3>
+				<ul>
+				<li>One in six items is now a ring and one in six, a necklace. The overall chance is the same as the gems had.
+				</li>
+				<li>Harl makes a <strong>ring or a necklace, your choice</strong>, always with new affixes. That is where the bad ones go.
+				</li></ul>
+				<h3>What happened to your gems</h3>
+				<ul>
+				<li>Ruby, Amethyst and Sapphire became rings; Emerald and Topaz, necklaces. Same tier, same attribute, and at least the same health or mana. From tier 5 on they also gained a third affix, rolled.
+				</li>
+				<li>If you wore two that would go to the same place, one became a ring and the other a necklace, with everything it already gave.
+				</li>
+				<li><strong><em>The Unspent Hour</em></strong> goes on the ring slot, with the same numbers as before. Since there is only one ring slot, <strong>you can no longer wear two</strong>; whoever did finds the other one in the bag.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.7.3">
+			<h2><a href="#v0.7.3">0.7.3</a> <span>Stronger beasts, bars on the hero and leveling up</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The Ranger's beasts really hit · Health and mana under the hero · Leveling up.</p>
+			<details>
+				<summary>Everything in 0.7.3</summary>
+				<h3 id="all-0.7.3">The Ranger's beasts really hit</h3>
+				<p>The damage of all of them roughly <strong>doubled</strong>, and the pace of their blows is the same. They used to be 10% to 23% of the Ranger's damage; now they are 17% to 37%.</p>
+				<div class="table"><table><thead>
+				<tr><th>Tier</th><th>Beast</th><th>Damage per blow before</th><th>Now</th></tr>
+				</thead><tbody>
+				<tr><td>M0</td><td>Squirrel</td><td>1.1</td><td>2.0</td></tr>
+				<tr><td>M1</td><td>Fox</td><td>1.4</td><td>2.7</td></tr>
+				<tr><td>M2</td><td>Owl (three feathers)</td><td>0.8 each</td><td>1.5 each</td></tr>
+				<tr><td>M3</td><td>Wolf</td><td>2.9</td><td>5.7</td></tr>
+				<tr><td>M4</td><td>Bear</td><td>7</td><td>16</td></tr>
+				<tr><td>M5</td><td>White Stag</td><td>11</td><td>25</td></tr>
+				<tr><td>M6</td><td>Lynx (bites every 0.4 s)</td><td>7</td><td>17</td></tr>
+				<tr><td>M7</td><td>Old Boar</td><td>26</td><td>61</td></tr>
+				<tr><td>M8</td><td>Viper</td><td>16, plus venom</td><td>40, plus venom 18% stronger</td></tr>
+				<tr><td>M9</td><td>Silverback</td><td>73, and 228 on leaving</td><td>134, and 425 on leaving</td></tr>
+				<tr><td>M10</td><td>Dawnhound</td><td>35; The Wild Hunt, 580</td><td>64; The Wild Hunt, 967</td></tr>
+				</tbody></table></div>
+				<p>These are the numbers of someone at the level where each tier is used.</p>
+				<ul>
+				<li><strong>The Ranger's weapons didn't change.</strong> From M4 to M8 this was the class with the lowest damage; now it stays close to the other two at every tier:
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Level 40, full set</th><th>Ranger before</th><th>Ranger now</th><th>Pyromancer</th><th>Assassin (at the right distance)</th></tr>
+				</thead><tbody>
+				<tr><td>M4</td><td>51</td><td>61</td><td>67</td><td>67</td></tr>
+				<tr><td>M6</td><td>114</td><td>141</td><td>154</td><td>135</td></tr>
+				<tr><td>M7</td><td>176</td><td>212</td><td>247</td><td>212</td></tr>
+				<tr><td>M8</td><td>302</td><td>345</td><td>362</td><td>367</td></tr>
+				<tr><td>M9</td><td>555</td><td>624</td><td>544</td><td>628</td></tr>
+				<tr><td>M10</td><td>1,113</td><td>1,204</td><td>1,057</td><td>1,301</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li>Measured with the bot: in the Gloamwood, the Ranger loses less health in 90 s (3.0 bars instead of 5.3); in the den, it beat the matriarch 2 times out of 6, against none before; and the Warden falls in 42 s, not 51.
+				</li></ul>
+				<h3>Health and mana under the hero</h3>
+				<ul>
+				<li>Two thin bars under the feet, like the enemies' ones: <strong>health in red and mana in blue</strong>, with a white tick at the point where the special becomes available.
+				</li>
+				<li>In Settings, <strong><em>Bars on hero</em></strong> picks <em>Off</em>, <em>Health</em>, <em>Mana</em> or <em>Both</em>. It starts at <em>Both</em>, and the choice holds for every save on this computer.
+				</li>
+				<li>They vanish when everything is full and no one is hunting you, and stay below the shots. The bars in the corner of the screen are still there, with the numbers.
+				</li></ul>
+				<h3>Leveling up</h3>
+				<ul>
+				<li>A <strong>ring of runes</strong> opens on the ground, a <strong>column of light</strong> rises from your feet and lights up what is around, with real shadows, and golden sparks rise with it. It lasts a little over 1 second and stays below the shots.
+				</li>
+				<li>Above you appear the level and <strong>what has grown</strong>: &quot;+5 Health, +1 Strength&quot;...
+				</li>
+				<li>The experience bar shines as it empties.
+				</li>
+				<li>At levels <strong>10, 20, 30 and 40</strong> the light is larger and the sound, longer. At 40, the last one, there is a notice of its own.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.7.2">
+			<h2><a href="#v0.7.2">0.7.2</a> <span>The Eternal Tier</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>A tier outside the ladder.</p>
+			<details>
+				<summary>Everything in 0.7.2</summary>
+				<h3 id="all-0.7.2">A tier outside the ladder</h3>
+				<p>Some items have no tier number: they belong to the <strong>Eternal Tier</strong>. Each has a name of its own, comes from <strong>a single boss</strong>, and its strength matches that boss. They aren't better than tier items on principle, but the ones from the end of the game may go past even tier 15.</p>
+				<ul>
+				<li><strong>The Unspent Hour</strong>, the first: a glass ring with sand running inside, without ever stopping. <strong>It only drops from Auger, in 2.4% of victories</strong>, and echoes don't change that chance.
+				<ul>
+				<li>Any class can use it, in either of the two jewel slots.
+				</li>
+				<li><strong>+10% movement speed, +26 Dexterity and +26 Agility</strong> (26 is what a tier 8 jewel gives). It gives no health or mana.
+				</li>
+				<li><strong><em>Turned Glass</em>:</strong> when you use the special, <strong>all the mana it cost comes back at once, once every 80 seconds</strong>. It fires on its own, and the seconds left show on top of the ring. You need to have the special's mana to use it. You can wear two: the speed and the attributes add up (+20%, +52 and +52), but the mana comes back only once.
+				</li></ul>
+				</li>
+				<li><strong>A bag of its own:</strong> larger than the arcane one, made of sky. The ground around it becomes night, with stars and letters that turn, and golden dust rises in two spirals up to a star. It has its own sound, waits <strong>30 minutes</strong> on the ground and shows on the map with a mark only it has.
+				</li>
+				<li><strong>A frame of its own:</strong> gold with a knot in each corner and the night behind the item. No tier has that shape.
+				</li>
+				<li><strong>Living icon:</strong> the drawing moves in the bag, in the chest and on the body. On the ring, the sand goes around inside the glass and a cloud of sand turns around it. <strong>Every item from tier 12 on will move too</strong>, once they exist.
+				</li>
+				<li>Harl won't melt an Eternal Tier item.
+				</li>
+				<li>For now the ring is the only item of this tier. The Lightless King's five stored items left the game: he doesn't appear in it yet, so no one could earn them.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.7.1">
+			<h2><a href="#v0.7.1">0.7.1</a> <span>The Ranger's beasts, and every shot counts</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The Ranger's beasts were remade · There is no more invincibility after a hit · A stronger Assassin at the start · Water no longer stops shots.</p>
+			<details>
+				<summary>Everything in 0.7.1</summary>
+				<h3 id="all-0.7.1">The Ranger's beasts were remade</h3>
+				<p>They used to be eleven still drawings sliding along the ground. Now each one has its own anatomy, size, way of walking, blow and arrival, in 14 frames.</p>
+				<ul>
+				<li><strong>Silverback:</strong> a real gorilla. It walks on all fours, on its knuckles, with a silver back. To strike, it <strong>stands on two legs</strong>, raises its fists and brings both down on the ground. It arrives beating its chest, and its farewell blow is also standing. The blow lands where the fists fall, and the cracks in the ground are new.
+				</li>
+				<li><strong>Bear:</strong> rears up and rips with its claws, which leave streaks in the air.
+				</li>
+				<li><strong>White Stag</strong> and <strong>Old Boar:</strong> lower their heads before the charge. The stag leaves light behind it; the boar, dirt.
+				</li>
+				<li><strong>Fox:</strong> leaps and lands snout first on the target. <strong>Lynx:</strong> crouches and pounces with its claws. <strong>Wolf:</strong> arrives howling and bites at full stretch.
+				</li>
+				<li><strong>Viper:</strong> ripples as it moves, coils and strikes. <strong>Owl:</strong> really beats its wings. <strong>Squirrel:</strong> sits and throws the chestnut.
+				</li>
+				<li><strong>Dawnhound:</strong> mane and tail of fire, and sheds embers when it runs.
+				</li>
+				<li><strong>The Wild Hunt</strong> shows the ten beasts running.
+				</li>
+				<li>When idle, they sometimes howl, beat their chests or look around. Their shadows are fainter, so they don't darken you or the target.
+				</li>
+				<li>The pace of their blows is the same. The damage went up right after (see above).
+				</li></ul>
+				<h3>There is no more invincibility after a hit</h3>
+				<p>Taking a shot used to leave you immune for an instant (0.08 s; up to 0.6 s on the Warden's stones and other boss blows). That is why only two shots of a row would hit. <strong>Now every projectile hurts on its own:</strong> whoever takes five at the same time takes all five, from a boss or from a common creature.</p>
+				<ul>
+				<li>Mawkin's scythe and the Warden's row of stones got much more dangerous for whoever stands in the whole path.
+				</li>
+				<li>The Assassin's leap still goes through shots: that is the class's skill.
+				</li>
+				<li>So the difficulty wouldn't shoot up along with it, <strong>bursts hurt less per shot</strong>. Whoever takes one or two suffers less than before; whoever takes the whole burst, much more.
+				<ul>
+				<li><strong>Catacombs:</strong> the dwellers' grouped shots hurt 11% to 36% less. It is measured against the usual target, half the runs at level 7 with M2: the bot made it in 12 of 24.
+				</li>
+				<li><strong>From the mainland on:</strong> bursts of three shots or more, about 20% less per shot. The desert's shotguns didn't change.
+				</li>
+				<li><strong>Bosses:</strong> Mawkin's fan from 68 to 54 and the scythe from 78 to 46; the matriarch's burst from 72 to 54; the king's fan of seven, from 40 to 34. <strong>The Warden stayed as it was.</strong>
+				</li>
+				<li>In the same runs, old rule against new: matriarch 4 of 6 and 3 of 6; Mawkin 1 of 6 in both; 90 s of forest, 1.3 and 2.2 health bars lost with the Assassin. It got a little harsher, not a different game.
+				</li></ul>
+				</li></ul>
+				<h3>A stronger Assassin at the start</h3>
+				<p>The class was too weak on the island.</p>
+				<ul>
+				<li><strong>Health at level 1:</strong> from 86 to <strong>106</strong> (the Ranger has 90). At level 40 it is still the same, 283.
+				</li>
+				<li><strong>Knife damage:</strong> +30% at M0, +28% at M1, +24% at M2, +18% at M3, +12% at M4 and +6% at M5. From M6 on, nothing changes.
+				</li>
+				<li><strong>Leap cut:</strong> 6 to 8 at M0, 8 to 10.5 at M1, 11 to 14 at M2, 15 to 18 at M3 and 20 to 22.5 at M4.
+				</li>
+				<li>In the bot test, at level 4 with M1, the Assassin takes down the Warden in 47 s; it used to take 60, and the Ranger takes 78.
+				</li></ul>
+				<h3>Water no longer stops shots</h3>
+				<p>Shots, yours and the enemies', pass over water. It only holds the feet. If the Ranger's arrow falls in the water, the beast appears on the bank.</p>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.7.0">
+			<h2><a href="#v0.7.0">0.7.0</a> <span>The desert and the Assassin</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The desert · The Last Oasis, the dungeon · Auger, the Worm Below · New class: Assassin · Screens.</p>
+			<details>
+				<summary>Everything in 0.7.0</summary>
+				<h3 id="all-0.7.0">The desert</h3>
+				<p>East of Low Harrow a whole region now opens up, as hard as the Gloamwood. It is an <strong>alternative</strong> to the forest, not the next step: the enemies teach up to the same level and drop the same tiers.</p>
+				<ul>
+				<li><strong>Two places:</strong> <em>The Hollow Sands</em>, the dunes, and farther out <em>The Long Bones</em>, with skeletons the size of houses. There are dunes, cracked salt, red stone, stone towers, cacti, a lost caravan, a sunken temple, a well and signs to read. The wind blows sand all the time.
+				</li>
+				<li><strong>Twelve new enemies.</strong> Some do what no one did before:
+				<ul>
+				<li><strong>Antlion:</strong> lives at the bottom of a funnel of sand that pulls you in.
+				</li>
+				<li><strong>Wormling:</strong> dives, runs under the sand and comes out beside you. The mound of sand shows where it is coming from.
+				</li>
+				<li><strong>Pricklejack</strong> and <strong>Sandstone Colossus:</strong> pretend to be a cactus and a rock until you pass nearby.
+				</li>
+				<li><strong>Glass Basilisk:</strong> aims with a ray that gives warning, and then shoots very fast.
+				</li></ul>
+				</li>
+				<li><strong>Three mini-bosses with shotguns</strong>, two roaming at a time. All of them warn with a cone on the ground before shooting. <strong>Right against the barrel, the whole load kills</strong> even someone at level 40 with M8 (it takes 630 to 730 out of about 500 health). Three steps away, a sixth to a quarter of it hits, and one step to the side escapes almost everything.
+				<ul>
+				<li><strong>Bellmouth:</strong> two cannon shots, and then it has to reload. Hurt it enough at that moment and the weapon jams: it is left defenseless.
+				</li>
+				<li><strong>Quillback:</strong> a giant porcupine that curls up and rolls. Make it hit a rock and it ends up on its back.
+				</li>
+				<li><strong>The Mirage:</strong> becomes three. Only the real one has a shadow. Hitting the right one leaves it exposed; taking too long makes all three shoot.
+				</li></ul>
+				</li>
+				<li>An <strong>obelisk</strong> of its own, which wakes when the desert's boss falls.
+				</li></ul>
+				<h3>The Last Oasis, the dungeon</h3>
+				<p>Deep in the desert there is a mirage that doesn't move away when you walk toward it. Go through it. It is a dungeon <strong>under the open sky</strong>, rolled on every visit, with difficulty <strong>2 out of 10</strong>: ten basins linked by canyons, in a ring, and a dry lake in the middle. You can reach the boss by either side.</p>
+				<h3>Auger, the Worm Below</h3>
+				<p>The boss of the Oasis is a giant sand worm. <strong>The fight rewards staying close:</strong></p>
+				<ul>
+				<li>within 72 px of it (the golden circle on the ground), your blows deal <strong>35% more</strong>;
+				</li>
+				<li>its mouth turns slowly, and whoever circles it stays behind it;
+				</li>
+				<li>the rings of shots start far from its body, and the tail only chases whoever moves away.
+				</li></ul>
+				<p>In exchange, up close is where the load of lead kills, where it slams the ground and where there is less time to dodge the gravel falling from its plates.</p>
+				<ul>
+				<li><strong>The bells:</strong> twice in the fight the whole lake starts to sink. You have 13 seconds to ring the <strong>three bells</strong> around the lake. Made it? It comes up deaf and is at your mercy for 6 seconds, taking 50% more. Didn't? The bite takes close to 400 health.
+				</li>
+				<li><strong>Second act:</strong> a storm closes off the lake, with a <strong>sand tornado</strong> circling the edge.
+				</li>
+				<li><strong>Third act:</strong> its body surrounds the arena, the mouth shoots to both sides, and it leaps three times along lanes marked on the ground.
+				</li>
+				<li><strong>What it drops:</strong> M7 to M9, 1 to 3 feathers on every victory, and <strong>one M10 piece in 8% of victories</strong> (the matriarch, 5%).
+				</li></ul>
+				<h3>New class: Assassin</h3>
+				<p><strong>The closer, the stronger.</strong> The class awakens when the account beats the <strong>matriarch and Auger</strong>, in any order and with any class. In the test slot, the Admin tab unlocks it at once: start a new life and click <em>Unlock classes</em>.</p>
+				<ul>
+				<li><strong>Looks:</strong> teal hood, bone mask and mustard scarf. The Assassin stands still <strong>holding</strong> both knives, and they don't point at the mouse: only the cut goes in the direction of the aim.
+				</li>
+				<li><strong>Knives:</strong> very fast and with a short reach (72 px). Within 40 px of the target, they deal <strong>35% more</strong>.
+				</li>
+				<li><strong>Special, the mask:</strong> a leap toward the cursor. During the leap nothing can hit you, you cut whoever is in the way and break free of roots and webs.
+				<ul>
+				<li><strong>M3:</strong> marks whoever was cut; the next knife deals triple to them.
+				</li>
+				<li><strong>M4:</strong> killing a marked enemy gives back 20 mana.
+				</li>
+				<li><strong>M5 and M6:</strong> leaves smoke, which puts out enemy shots that enter it.
+				</li>
+				<li><strong>M7:</strong> leaves a straw dummy, and common enemies shoot at it for 2.5 s.
+				</li></ul>
+				</li>
+				<li><strong>At tier 8 the class changes:</strong> the knives become a <strong>flail</strong>, which sweeps a 92 px arc and deals 25% more with the tip. The mask calls <strong>the shade of a past life</strong> for 7 s: it walks mirrored and repeats your blows with 40% of the strength. Pressing again makes the two of you trade places, and the first swap is free.
+				</li>
+				<li><strong>M9:</strong> the shade lasts 8 s, and the swap cuts whoever is between the two (130).
+				</li>
+				<li><strong>M10:</strong> the shade never leaves, and mana pays for the swaps (420 damage to whoever is between you). The flail gains <em>Full Circle</em>: every four blows, one goes all the way around and puts out the shots it touches.
+				</li>
+				<li>Wears leather, like the Ranger. Has a story, quotes and skins of its own.
+				</li></ul>
+				<p>DPS at level 40, full set:</p>
+				<div class="table"><table><thead>
+				<tr><th>Tier</th><th>Ranger</th><th>Pyromancer</th><th>Assassin from afar</th><th>Assassin at the right distance</th></tr>
+				</thead><tbody>
+				<tr><td>M4</td><td>51</td><td>67</td><td>52</td><td>67</td></tr>
+				<tr><td>M7</td><td>176</td><td>247</td><td>162</td><td>213</td></tr>
+				<tr><td>M8</td><td>309</td><td>369</td><td>316</td><td>376</td></tr>
+				<tr><td>M9</td><td>578</td><td>561</td><td>551</td><td>652</td></tr>
+				<tr><td>M10</td><td>1,188</td><td>1,103</td><td>1,185</td><td>1,383</td></tr>
+				</tbody></table></div>
+				<h3>Screens</h3>
+				<ul>
+				<li><strong>Class choice and Chronicle remade</strong> to fit the ten classes: a row with the ten places, and a panel with the class being pointed at. The sleeping ones show only as a silhouette, with what is missing to awaken them.
+				</li>
+				<li>The Admin tab shows the echoes of one boss at a time: click its name to move to the next.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.6.1">
+			<h2><a href="#v0.6.1">0.6.1</a> <span>Cooldowns on screen, chest pieces, drops and feathers</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<ul>
+			<li><strong>Cooldown on top of the item:</strong> a power that needs to rest shows the seconds left on top of the item itself, in the bar and in the open bag. The slot darkens and slowly clears; when the power is back, the frame lights up for an instant. It applies to chest pieces and to the tier 10 emerald. If the item has two powers and one is still ready, the number shows without darkening.
+			</li>
+			<li>The icons above the health bar now show only what is in effect at that moment.
+			</li>
+			<li><strong>Lanternkeeper's Mantle:</strong> the three flames no longer come from the special. They light up when you take damage, and are a rescue: they cancel up to <strong>3 shots within 1.5 s at most</strong>, once every <strong>50 s</strong>. The shot that lights them is already the first of the three, so a blow that would kill is also canceled. A blow that isn't a shot, like the ones on the ground, hurts normally and also lights them. Each flame still burns whoever shot.
+			</li>
+			<li><strong>The tier 10 chest pieces follow the same rule</strong>: 3 shots, 1.5 s, every 50 s, from the moment you are hit.
+			<ul>
+			<li><strong>Dawnrunner's Coat:</strong> the three shots pass through you, and you run 30% faster while it lasts. Before, it let one shot through every 10 s.
+			</li>
+			<li><strong>Ashkeeper's Mantle:</strong> has the tier 9 flames and, once they are spent, the circle of ash, which now moves with you and swallows three more. Before, it blocked every shot for 5 s.
+			</li>
+			<li>Arcs around the body show how many shots are left.
+			</li></ul>
+			</li>
+			<li>Changing places doesn't erase the wait.
+			</li>
+			<li><strong>Drops off the map:</strong> sacks on the ground no longer become a dot on the map (M), nor appear in the legend. Only those with items from tier 11 on will show again, once they exist.
+			</li>
+			<li><strong>Sacks wait 5 minutes</strong> on the ground, instead of 2. The arcane sack still has 15.
+			</li>
+			<li><strong>Play Born Before</strong> now finds Godot inside the game's folder and prepares everything by itself the first time. <code>README.md</code> has a step-by-step guide to download and play.
+			</li>
+			<li><strong>Feathers with different rarities.</strong> Before, all six had the same chance (17% each). Now, out of every 100 feathers that drop:
+			</li></ul>
+			<div class="table"><table><thead>
+			<tr><th>Feather</th><th>How many</th></tr>
+			</thead><tbody>
+			<tr><td>Dexterity, Agility</td><td>28 each</td></tr>
+			<tr><td>Vigor, Wisdom</td><td>17 each</td></tr>
+			<tr><td>Strength, Health</td><td>5 each</td></tr>
+			</tbody></table></div>
+			<p>The chance of a feather dropping didn't change, only which one comes.</p>
+		</article>
+		<article class="parchment news" id="v0.6.0">
+			<h2><a href="#v0.6.0">0.6.0</a> <span>Tiers 9 and 10</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>Items now give <strong>powers</strong>. At tier 9, only the armor; at 10, every piece. None has a key: they all fire on their own.</p>
+			<details>
+				<summary>Everything in 0.6.0</summary>
+				<h3 id="all-0.6.0">Tier 9</h3>
+				<div class="table"><table><thead>
+				<tr><th>Item</th><th>What it does</th></tr>
+				</thead><tbody>
+				<tr><td>Thornwood Crossbow</td><td>the tier 8 crossbow, stronger: 67.8 per shot</td></tr>
+				<tr><td>Duskflame Staff</td><td>the tier 8 staff, stronger: 2 x 18.9</td></tr>
+				<tr><td><strong>Silverback Bolt</strong> (100 mana)</td><td>calls a gorilla for 9 s. It punches the ground and hurts everyone around (48), and leaves with a final blow of 150</td></tr>
+				<tr><td>Grimoire of Deep Fire (220 mana)</td><td>the blue fire of tier 8, with stronger flames, which spread farther</td></tr>
+				<tr><td><strong>Drumhide Coat</strong></td><td><em>Fourth Beat</em>: the fourth hit in a row bursts and deals the shot's damage again to everyone nearby</td></tr>
+				<tr><td><strong>Lanternkeeper's Mantle</strong></td><td><em>Keeper's Flames</em>: when you take damage, three flames light up around you. Each one swallows a shot and burns whoever shot it. They last 1.5 s, once every 50 s</td></tr>
+				</tbody></table></div>
+				<h3>Tier 10</h3>
+				<div class="table"><table><thead>
+				<tr><th>Item</th><th>What it does</th></tr>
+				</thead><tbody>
+				<tr><td><strong>Firstlight Crossbow</strong></td><td>every fourth shot is a ray of light: twice the damage, and it pierces everyone. The string brightens when it is ready</td></tr>
+				<tr><td><strong>Whitefire Staff</strong></td><td>hitting someone who already has three flames makes them all burst around the target, every 3 s per enemy</td></tr>
+				<tr><td><strong>Dawnhound Bolt</strong> (130 mana)</td><td>the <strong>Dawnhound</strong> follows you all the time, at no cost. It doesn't wake those who are calm. Using the special looses <strong>The Wild Hunt</strong>: every beast you ever called runs where you aim, hurts everyone in the way (360) and puts out the shots</td></tr>
+				<tr><td><strong>Grimoire of the Small Sun</strong> (260 mana)</td><td>the book no longer closes: every hit lights a flame, up to 3. Using the special raises <strong>a sun</strong> for 6 s: up to 8 flames per enemy, and 200 damage when it sets</td></tr>
+				<tr><td><strong>Dawnrunner's Coat</strong></td><td><em>Fourth Beat</em>, and <em>Slipstream</em>: when you are hit, up to three shots pass through you, and you run 30% faster, for 1.5 s. <strong>Once every 50 seconds</strong></td></tr>
+				<tr><td><strong>Ashkeeper's Mantle</strong></td><td><em>Keeper's Flames</em>, and <em>Ash Circle</em>: once the flames are spent, a circle of ash swallows three more shots in 1.5 s. <strong>Once every 50 seconds</strong></td></tr>
+				</tbody></table></div>
+				<p>The tier 10 gems have powers too. Two equal ones don't add up:</p>
+				<ul>
+				<li><strong>Ruby:</strong> each kill gives 3% damage for 6 s, up to 15%.
+				</li>
+				<li><strong>Amethyst:</strong> 20% more range.
+				</li>
+				<li><strong>Topaz:</strong> 3 s without taking damage, and you run 12% faster until the next blow.
+				</li>
+				<li><strong>Emerald:</strong> below 30% health, recovers 25% in 4 s, once per minute.
+				</li>
+				<li><strong>Sapphire:</strong> one special in five comes free.
+				</li></ul>
+				<p>DPS at level 40, full set:</p>
+				<div class="table"><table><thead>
+				<tr><th></th><th>M8</th><th>M9</th><th>M10</th></tr>
+				</thead><tbody>
+				<tr><td>Ranger</td><td>302</td><td>555</td><td>1,113</td></tr>
+				<tr><td>Pyromancer</td><td>362</td><td>544</td><td>1,057</td></tr>
+				</tbody></table></div>
+				<h3>Where they drop</h3>
+				<ul>
+				<li><strong>Tier 10:</strong> only from the matriarch, in <strong>5%</strong> of victories. Echoes don't change that chance.
+				</li>
+				<li><strong>Tier 9:</strong> matriarch 20%, mini-bosses 6%, and the Gloamwood's big creatures close to 1%.
+				</li>
+				<li><strong>Bosses and mini-bosses drop at most 3 things</strong>, always the best of the roll. The potion only comes when there is room. Feathers are separate.
+				</li>
+				<li><strong>Arcane sack:</strong> from tier 10 on the item falls in a purple sack, twice the size and with a light around it. It never mixes with the others and waits 15 minutes on the ground.
+				</li></ul>
+				<h3>The rest</h3>
+				<ul>
+				<li>Unique items now have a golden frame and name, so they aren't mistaken for the white of tier 10.
+				</li>
+				<li>The description of an item with a power is wider.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.5.0">
+			<h2><a href="#v0.5.0">0.5.0</a> <span>The Gloamwood</span></h2>
+			<p class="date"><time datetime="2026-12-26">December 26, 2026</time></p>
+			<p>The second region of the mainland. West of Low Harrow, where there used to be a barrier, the dark forest now begins.</p>
+			<details>
+				<summary>Everything in 0.5.0</summary>
+				<h3 id="all-0.5.0">Levels and difficulty</h3>
+				<ul>
+				<li><strong>The game no longer suggests a level anywhere</strong>: not at entrances, bosses, the boat or map travel.
+				</li>
+				<li><strong>The Gloamwood takes you to level 40.</strong> It is about 300 enemies and 5 matriarchs from 26 to 40. Low Harrow still goes up to 26.
+				</li>
+				<li><strong>Dungeon placard:</strong> on entering, the name appears large and, below it, the difficulty in feathers from 1 to 10. The den is <strong>1 out of 10</strong>, the first step of the scale. The Catacombs are a tutorial and show only the name.
+				</li></ul>
+				<h3>The forest</h3>
+				<ul>
+				<li>Dense woods with glades, trails, ponds, a loggers' camp and an old graveyard. It is still day, but the canopy covers the sun, which comes down in columns between the trees.
+				</li>
+				<li><strong>Webbed Deep</strong>, the depths of the forest: web on the ground and the trees, and tougher enemies.
+				</li>
+				<li><strong>Gloamwood obelisk:</strong> the second on the mainland. It wakes when the matriarch falls for the first time on the account.
+				</li>
+				<li><strong>Drops:</strong> M6 and M7, with a rare M8.
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Enemy</th><th>What it does</th></tr>
+				</thead><tbody>
+				<tr><td>Gloam Wolf</td><td>comes in a pack, surrounds and lunges</td></tr>
+				<tr><td>Gloam Spider</td><td>small and fast, moves in jerks</td></tr>
+				<tr><td>Lost Woodcutter</td><td>slow; gets up once after dying</td></tr>
+				<tr><td>Spore Bloat</td><td>comes close and bursts, with a warning on the ground</td></tr>
+				<tr><td>Lantern Moth</td><td>flies around you and shoots from afar</td></tr>
+				<tr><td>Rootwalker (big)</td><td>roots that hold you</td></tr>
+				<tr><td>Pale Weaver</td><td>spits web, which slows you</td></tr>
+				<tr><td>Broodmother (big)</td><td>releases her young when she dies</td></tr>
+				</tbody></table></div>
+				<h3>Mini-bosses that roam the forest</h3>
+				<p>Two at a time, always different, walking the whole region from your first visit. When one falls, another appears 7 to 11 minutes later. A notice comes up when there is one nearby, and its name goes to the top of the screen during the fight. You can flee: it heals and goes back to roaming.</p>
+				<ul>
+				<li><strong>Old Gullet</strong>, the fat goblin mage, with five goblins around him. He throws skulls that chase you, does belly leaps and hurries his band with bellows. When hurt, he calls a goblin and eats it to heal: kill the chosen one first and he gets dizzy.
+				</li>
+				<li><strong>Hollowhorn</strong>, the white stag. It charges in a straight line, leaves thorns in its path and surrounds you with roots with a single way out.
+				</li>
+				<li><strong>The Moonless</strong>, the owl. It dives while dropping feathers that burst, and splits into three. The fakes cast no shadow; hitting the real one brings it down for an instant.
+				</li></ul>
+				<p>They always drop M6 to M8 items and have a <strong>15% chance of dropping a feather</strong>, even before the matriarch.</p>
+				<h3>The matriarch's den</h3>
+				<ul>
+				<li>The entrance is deep in the forest, in a rolled place. Below there are different tunnels and rooms on every visit: egg nests, larders of cocoons, ossuaries. Some cocoons hold items; others, enemies.
+				</li>
+				<li><strong>The first time</strong>, there is a man in front of the cage. The interact key moves through his lines.
+				</li>
+				<li><strong>Skein, the Brood Matriarch</strong>, in three acts:
+				<ol>
+				<li>leaps, charges, web on the ground and eggs that hatch if you let them;
+				</li>
+				<li>she covers the cage and everything goes dark. Tearing the web brings back the light and leaves her dizzy;
+				</li>
+				<li>the cage cracks, and the fire comes out in waves that burn the webs and hurt the matriarch.
+				</li></ol>
+				</li>
+				<li>Luring her against the cage during a charge also leaves her dizzy.
+				</li>
+				<li>After you win, the exit leads back to the same forest, with the map as it was.
+				</li></ul>
+				<h3>Phoenix feathers</h3>
+				<ul>
+				<li><strong>Before you free the phoenix</strong>, the feather is a <em>Strange Feather</em>, with a description that explains nothing. Orvar has something to say about it. <strong>Afterward</strong>, all of them show their name and the attribute they raise.
+				</li>
+				<li><strong>Six kinds:</strong> Strength, Dexterity, Agility, Vigor and Wisdom give +1 each; Health gives +5 health. They only count for that character, until they die.
+				</li>
+				<li><strong>The phoenix lives in the hall.</strong> Take the feathers to her to use them, from the bag or the chest.
+				</li>
+				<li><strong>Each class has its limit</strong>, which grows with the level: half at 20, all of it at 40.
+				</li></ul>
+				<div class="table"><table><thead>
+				<tr><th>Feather</th><th>Ranger</th><th>Pyromancer</th></tr>
+				</thead><tbody>
+				<tr><td>Strength</td><td>50</td><td>40</td></tr>
+				<tr><td>Dexterity</td><td>50</td><td>25</td></tr>
+				<tr><td>Agility</td><td>30</td><td>25</td></tr>
+				<tr><td>Vigor</td><td>40</td><td>45</td></tr>
+				<tr><td>Wisdom</td><td>30</td><td>65</td></tr>
+				<tr><td>Health</td><td>40 (+200)</td><td>34 (+170)</td></tr>
+				</tbody></table></div>
+				<ul>
+				<li><strong>Stacks of up to 50</strong> per slot, in the bag and the chest. The 51st takes another slot.
+				</li>
+				<li><strong>Where they come from:</strong> the matriarch gives 1 on the first victory and 1 to 3 on the next ones (70% one, 22% two, 8% three). Once the phoenix is free, the enemies of the forest and the den also start dropping them, with a small chance.
+				</li></ul>
+				<h3>The rest</h3>
+				<ul>
+				<li>Harl and Orvar have new conversations about the man at the cage and the phoenix.
+				</li>
+				<li>The map's legend now has two columns, and the names of the regions no longer cross.
+				</li>
+				<li>Bosses no longer show a second little bar under their bodies. The one at the top of the screen is enough.
+				</li>
+				<li><strong>Save and quit</strong> returns to the title screen instead of closing the game.
+				</li>
+				<li>Test slot: the matriarch's echoes, and a button that fills or empties the feathers.
+				</li></ul>
+			</details>
+		</article>
+		<article class="parchment news" id="v0.1.0">
+			<h2><a href="#v0.1.0">0.1.0 to 0.4.0</a> <span>Before that</span></h2>
+			<ul>
+			<li><strong>Obelisk:</strong> you can travel by clicking it, or the boat, from anywhere on the mainland, except in combat.
+			</li>
+			<li><strong>Shots stop where you can't step</strong>: water, fence and barrier. Sight still passes.
+			</li>
+			<li><strong>R takes you home:</strong> the hall, the temple or the beach, depending on what the character has already opened.
+			</li>
+			<li><strong>Title screen</strong> with the hall in the background, and a shorter Esc menu.
+			</li>
+			<li><strong>Icons above bosses</strong> show fire, blue flame and venom.
+			</li>
+			<li><strong>Crows</strong> are slower, don't flee, and shoot while circling.
+			</li></ul>
+		</article>
+	</div>
+</main>
+
+<footer>
+	<svg class="runes" viewBox="-1 -0.5 52 7" aria-hidden="true"><path d="M0 0V6M0 2L3 0M0 4L3 2M8 6V0L11 2V6M16 0V6M16 1.5L19 3L16 4.5M25.5 0L27 3L25.5 6L24 3L25.5 0M32 6V0L35 1.5L32 3L35 6M41.5 0V6M40 2L41.5 0L43 2M48 6V0L49.5 2L51 0V6"/></svg>
+	<p>Born Before is in alpha: it is still being made, and things change from one version to the next.</p>
+	<p>Set in <a href="fonts/PirataOne-OFL.txt">Pirata One</a> and <a href="fonts/Alegreya-OFL.txt">Alegreya</a>.</p>
+</footer>
+
+<script src="patches.js?v=1687770307"></script>
+</body>
+</html>

@@ -1,27 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="glide">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Born Before: Remembrance</title>
-<meta name="description" content="A hardcore single-player bullet hell in pixel art. For Windows and macOS.">
+<meta name="description" content="A hardcore bullet hell in pixel art, alone or with up to three friends. For Windows and macOS.">
 <meta name="theme-color" content="#08070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Born Before: Remembrance">
-<meta property="og:description" content="A hardcore single-player bullet hell in pixel art. Version 0.16.1, for Windows and macOS.">
+<meta property="og:description" content="A hardcore bullet hell in pixel art, alone or with up to three friends. Version 0.16.1, for Windows and macOS.">
 <meta property="og:url" content="https://purity-squared.github.io/">
 <meta property="og:image" content="https://purity-squared.github.io/0.16.1.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="preload" href="fonts/PirataOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=0.16.1">
+<link rel="stylesheet" href="style.css?v=1687770307">
 </head>
 <body>
 
 <header class="hall">
+	<nav class="tabs" aria-label="Pages">
+		<a class="tab" href="index.html" aria-current="page">The game</a>
+		<a class="tab" href="patches.html">Patch notes</a>
+	</nav>
 	<div class="title">
 		<h1>Born Before <span>Remembrance</span></h1>
-		<p class="pitch">A hardcore single-player bullet hell in pixel art.</p>
+		<p class="pitch">A hardcore bullet hell in pixel art, alone or with up to three friends.</p>
 		<ul class="downloads">
 			<li><a class="stone" href="https://github.com/Purity-Squared/purity-squared.github.io/releases/download/v0.16.1/Born-Before-Windows.zip">
 				<svg viewBox="-0.5 -0.5 4 7" aria-hidden="true"><path d="M0 0V6M0 1.5L3 3L0 4.5"/></svg>
@@ -36,6 +40,7 @@
 		</ul>
 		<p class="password"><strong>The ZIP asks for a password.</strong> Whoever told you about the game has it.</p>
 	</div>
+	<a class="down" href="#news" aria-label="What’s new, below"><svg viewBox="0 0 24 10" aria-hidden="true"><path d="M1 1L12 9L23 1"/></svg></a>
 	<p class="version">v0.16.1 alpha</p>
 </header>
 
@@ -43,13 +48,14 @@
 	<section class="parchment news" aria-labelledby="news">
 		<h2 id="news">What’s new in 0.16.1: your own name, faster shots, and what an echo is worth</h2>
 		<p class="date"><time datetime="2026-12-30">December 30, 2026</time></p>
-		<a class="picture" href="0.16.1.png"><img src="0.16.1.png" width="1440" height="1382" alt="Coil at echo 48, with what the echo gives right under her name; the player's own name, on the screen where a new life begins; the Pyromancer's fire on its way; a beast arriving where the cursor is; the Warden, before being woken; and the echoes of a class in the Chronicle"></a>
+		<a class="picture" href="0.16.1.png"><img src="0.16.1.webp" width="1440" height="1382" alt="Coil at echo 48, with what the echo gives right under her name; the player's own name, on the screen where a new life begins; the Pyromancer's fire on its way; a beast arriving where the cursor is; the Warden, before being woken; and the echoes of a class in the Chronicle"></a>
 		<ul>
 			<li><strong>You choose your own name</strong>, and every character of your save goes by it.</li>
 			<li><strong>The Pyromancer's shots fly twice as fast, and the Ranger's, almost</strong>, so that both are much easier to land.</li>
 			<li><strong>The Ranger's beast comes right where your cursor is.</strong></li>
 			<li><strong>Echoes no longer make a boss stronger.</strong> Each one makes its items a little more likely instead, up to three times at echo 100, and the game shows how much.</li>
 		</ul>
+		<p class="more"><a href="patches.html#all-0.16.1">Read everything that changed</a></p>
 	</section>
 
 	<h2 class="over">The first time you open it</h2>
@@ -89,6 +95,7 @@
 			<li>Drag <b>Born Before</b> to where the old one is, and choose to <b>replace</b> it.</li>
 			<li>Open it and click <b>Continue</b>. Your character is where you left them.</li>
 		</ol>
+		<p><strong>Playing with friends?</strong> All of you need the same version.</p>
 		<p>A new version reads the saves of all the older ones, but not the other way around: don’t go back to an older version with a save you have played in a newer one.</p>
 	</section>
 </main>
