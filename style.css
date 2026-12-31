@@ -11,7 +11,6 @@
 	--ink: #2a1a12;
 	--faded: #54402a;      /* the worn ink of the game, darker, to be read at this size */
 	--rust: #8c2f16;
-	--chapter: #ccadff;
 	--night: #08070b;
 	--outline: #0a050f;
 	--title: "Pirata One", "Palatino Linotype", Georgia, serif;
@@ -48,13 +47,16 @@ b, strong { font-weight: 750; }
 }
 .title { text-align: center; }
 h1 {
-	font-size: clamp(4rem, 13vw, 9.5rem);
+	font-size: clamp(3.25rem, 9vw, 6rem);
 	line-height: 0.9;
 	color: var(--gold);
 	-webkit-text-stroke: 0.11em var(--outline);
 	paint-order: stroke fill;
 }
-h1 span { display: block; margin-top: 0.1em; font-size: 0.36em; color: var(--chapter); -webkit-text-stroke-width: 0.16em; }
+/* The logo of the game (art/ui/logo.png there), always a whole number of times its size, so that its pixels stay square */
+.logo { display: block; width: calc(168px * var(--times)); max-width: 100%; height: auto; margin: 0 auto; image-rendering: pixelated; --times: 3; }
+@media (max-width: 40rem), (max-height: 44rem) { .logo { --times: 2; } }
+@media (min-width: 80rem) and (min-height: 60rem) { .logo { --times: 4; } }
 .pitch { margin-top: 1.25rem; font-size: 1.375rem; text-wrap: balance; }
 .pitch, .password, .version { text-shadow: 0 0 0.5em var(--outline), 0 1px 0.15em var(--outline); }
 .downloads { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 2rem 0 1.25rem; padding: 0; list-style: none; }
@@ -133,7 +135,6 @@ ol li::marker { font-family: var(--title); font-size: 1.15em; color: var(--rust)
 
 /* The history: every version, one below the other, and the list to move between them, which stays in sight */
 .low { min-height: 0; padding: 6.5rem 1.25rem 4rem; }
-.low h1 { font-size: clamp(3.25rem, 9vw, 6rem); }
 .low .pitch { margin-top: 1rem; }
 .history { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); gap: 1.25rem; align-items: start; max-width: 86rem; }
 .feed { display: grid; gap: 2rem; }
