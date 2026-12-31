@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#08070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Born Before: patch notes">
-<meta property="og:description" content="The latest is 0.17.0: the Bestiary, a new face for every screen, and new monsters.">
+<meta property="og:description" content="The latest is 0.17.1: a quick slot.">
 <meta property="og:url" content="https://purity-squared.github.io/patches.html">
-<meta property="og:image" content="https://purity-squared.github.io/0.17.0.png">
+<meta property="og:image" content="https://purity-squared.github.io/0.17.1.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="preload" href="fonts/PirataOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -32,6 +32,7 @@
 <main class="history">
 	<nav class="versions" aria-label="Versions">
 		<ol>
+			<li><a href="#v0.17.1"><b>0.17.1</b> <span>A quick slot</span></a></li>
 			<li><a href="#v0.17.0"><b>0.17.0</b> <span>The Bestiary, a new face for every screen, and new monsters</span></a></li>
 			<li><a href="#v0.16.1"><b>0.16.1</b> <span>Your own name, faster shots, and what an echo is worth</span></a></li>
 			<li><a href="#v0.16.0"><b>0.16.0</b> <span>Playing together</span></a></li>
@@ -60,10 +61,55 @@
 		</ol>
 	</nav>
 	<div class="feed">
+		<article class="parchment news" id="v0.17.1">
+			<h2><a href="#v0.17.1">0.17.1</a> <span>A quick slot</span></h2>
+			<p class="date"><time datetime="2026-12-31">December 31, 2026</time></p>
+			<a class="picture" href="0.17.1.png"><img src="0.17.1.webp" width="1440" height="810" alt="The bag open in the hall: a Fury Potion carries the T of the quick slot, and shows up in the bar, between the necklace and the health potions" fetchpriority="high"></a>
+			<ul>
+			<li><strong>A quick slot in the bar.</strong> Right-click something in your bag to put it there, and press <strong>T</strong> to use it or put it on, in the middle of a fight.
+			</li>
+			<li><strong>Sort is on every screen that shows the bag or the chest.</strong> It was missing for the bag at the forge, and for the chest when you choose who to be next.
+			</li>
+			<li><strong>How long a character has been alive no longer counts in safe places: the temple and the hall.</strong>
+			</li></ul>
+			<details>
+				<summary>Everything in 0.17.1</summary>
+				<h3 id="all-0.17.1">The quick slot</h3>
+				<ul>
+				<li>It takes anything you can use or wear: Fury, Ward and Haste Potions, weapons, specials, armor, rings and necklaces. Health and mana potions already have their own keys, and don't go there.
+				</li>
+				<li>When you put something on, it trades places with what you were wearing, which goes to the quick slot. Press <strong>T</strong> again to go back.
+				</li>
+				<li>It isn't one more place in the bag. What is in it stays in the bag, takes its room there, and is marked with the key.
+				</li>
+				<li><strong>Putting a piece back on doesn't bring its power back any sooner.</strong> The rest goes on whether you wear it or not, and two pieces of the same tier share it. A piece of tier 10 and one of tier 11 have rescues of their own, so trading one for the other is worth it. The quick slot shows the seconds that are left.
+				</li>
+				<li>For potions, it shows how many are left. After the last one it waits, and the next one you pick up is ready again.
+				</li>
+				<li>Right-click the same thing again, or the quick slot itself, to empty it. You can also drag things there.
+				</li>
+				<li>Each character has their own, and it is saved. You can change the key in Settings.
+				</li></ul>
+				<h3>The bag</h3>
+				<ul>
+				<li><strong>The right button in the bag no longer equips: it is for the quick slot.</strong> To use or equip something, double-click it or drag it, as you already could. On health and mana potions it still fills the belt, and with the chest open it still stores and takes out.
+				</li>
+				<li><em>Sort</em> puts things in this order: potions, weapons, specials, armor, rings and necklaces, with the best of each kind first.
+				</li></ul>
+				<h3>Time alive</h3>
+				<ul>
+				<li>It counts everywhere something can hurt you: the island, the Catacombs, the mainland and its dungeons. The beaches where you arrive count too, because creatures get there.
+				</li>
+				<li>It is the time you see in the Esc menu, on your hero in the refuge and on the tombstones of the Chronicle.
+				</li>
+				<li>The time your characters already have stays as it is: what they spent in the temple and in the hall before this version isn't taken away.
+				</li></ul>
+			</details>
+		</article>
 		<article class="parchment news" id="v0.17.0">
 			<h2><a href="#v0.17.0">0.17.0</a> <span>The Bestiary, a new face for every screen, and new monsters</span></h2>
 			<p class="date"><time datetime="2026-12-31">December 31, 2026</time></p>
-			<a class="picture" href="0.17.0.png"><img src="0.17.0.webp" width="1920" height="1083" alt="The refuge, with the sections on the left, the hero, the bag and the chest; Coil's page in the Bestiary; and the fights against Pride and Coil, redrawn, with the smaller bar and the boss's name as a thin line" fetchpriority="high"></a>
+			<a class="picture" href="0.17.0.png"><img src="0.17.0.webp" width="1920" height="1083" alt="The refuge, with the sections on the left, the hero, the bag and the chest; Coil's page in the Bestiary; and the fights against Pride and Coil, redrawn, with the smaller bar and the boss's name as a thin line" loading="lazy"></a>
 			<ul>
 			<li><strong>A new book in the refuge: the Bestiary.</strong> Every creature, mini-boss and boss you have slain, with everything it can drop and how often.
 			</li>
